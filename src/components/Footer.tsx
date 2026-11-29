@@ -70,6 +70,16 @@ export default function Footer() {
               &ldquo;Boobehs AG&rdquo; (a common misspelling). Same person: a content marketer in Chennai
               and the founder of Gari Tech.
             </p>
+            <nav aria-label="popular guides" className="flex flex-wrap gap-x-5 gap-y-1 font-body text-[13px] text-ink-soft sm:justify-end">
+              <Link href="/blog/tribe-fortis-marketing-case-study" className="hover:text-coral">Tribe Fortis marketing case study</Link>
+              <Link href="/blog/how-to-start-freelancing-as-a-student-in-india" className="hover:text-coral">Start freelancing as a student</Link>
+              <Link href="/blog/how-to-become-a-content-marketer-in-india" className="hover:text-coral">Become a content marketer in India</Link>
+              <Link href="/blog/how-to-get-an-internship-without-paying-india" className="hover:text-coral">Get an internship without paying</Link>
+              <Link href="/blog/how-to-start-a-newsletter-as-a-student-in-india" className="hover:text-coral">Start a newsletter as a student</Link>
+              <Link href="/blog/how-to-start-a-student-startup-community" className="hover:text-coral">Start a student startup community</Link>
+              <Link href="/blog/build-with-boo-notes-from-a-confused-college-student" className="hover:text-coral">Build With Boo, issue 1</Link>
+              <Link href="/personal/books/dance" className="hover:text-coral">Dancing, badly, on purpose</Link>
+            </nav>
             <Link
               href="/personal"
               className="font-hand text-xl text-coral-deep hover:underline"

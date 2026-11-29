@@ -9,7 +9,8 @@ import type { Faq } from "@/content/entity";
 export type Service = {
   slug: string;
   name: string; // short label for cards and breadcrumbs
-  title: string; // <title> and h1 style phrase
+  title: string; // h1 style phrase
+  metaTitle?: string; // shorter <title> when title + " | Gari Tech" would be too long
   description: string;
   lead: string;
   gets: [string, string][];
@@ -230,6 +231,7 @@ export const services: Service[] = [
     slug: "personal-branding-for-founders-in-chennai",
     name: "Personal branding and LinkedIn",
     title: "Personal branding and LinkedIn content for founders in Chennai",
+    metaTitle: "Personal Branding for Founders in Chennai",
     description:
       "Personal branding and LinkedIn content for founders, consultants and professionals in Chennai, written in your own voice from your real experience.",
     lead: "People buy from people they recognise. Gari Tech helps founders, consultants and professionals build a personal brand on LinkedIn with content that sounds like them and comes from real experience.",

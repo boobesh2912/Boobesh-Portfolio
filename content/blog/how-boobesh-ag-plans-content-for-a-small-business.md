@@ -1,6 +1,8 @@
 ---
 title: "How Boobesh AG plans content for a small business: my step by step method"
 excerpt: "Boobesh AG, founder of Gari Tech, explains the step by step way he plans content marketing for a small business in Chennai: the questions, the calendar, the writing, and the monthly review."
+seoTitle: "How Boobesh AG Plans Content for a Business"
+seoDescription: "The six step method Boobesh AG of Gari Tech uses to plan content for a small business: goal, customer questions, a monthly calendar, writing and review."
 date: "2026-11-29"
 tags: ["boobesh ag", "boobesh", "gari tech", "content marketing", "content strategy", "chennai"]
 ---

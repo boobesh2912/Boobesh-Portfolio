@@ -11,7 +11,14 @@ export type PostMeta = {
   slug: string;
   title: string;
   excerpt: string;
+  /* optional search-result title and description; the visible title and excerpt stay as written */
+  seoTitle?: string;
+  seoDescription?: string;
+  /* set when the same article lives on another site and that URL should get the credit */
+  canonical?: string;
   date: string;
+  /* last real edit, from `updated` in the front matter; falls back to date */
+  updated: string;
   tags: string[];
   readingTime: string;
   thumbnail: string;
@@ -20,6 +27,7 @@ export type PostMeta = {
 
 export type Post = PostMeta & {
   html: string;
+  markdown: string;
   video?: { src: string; poster: string; label: string };
 };
 
@@ -41,7 +49,11 @@ export function getAllPosts(): PostMeta[] {
       slug,
       title: data.title as string,
       excerpt: data.excerpt as string,
+      seoTitle: data.seoTitle as string | undefined,
+      seoDescription: data.seoDescription as string | undefined,
+      canonical: data.canonical as string | undefined,
       date: data.date as string,
+      updated: ((data.updated as string) ?? (data.date as string)),
       tags: (data.tags as string[]) ?? [],
       readingTime: readingTime(content).text,
       thumbnail: (data.thumbnail as string) ?? "",
@@ -64,11 +76,16 @@ export async function getPostBySlug(slug: string): Promise<Post | null> {
     slug,
     title: data.title as string,
     excerpt: data.excerpt as string,
+    seoTitle: data.seoTitle as string | undefined,
+    seoDescription: data.seoDescription as string | undefined,
+    canonical: data.canonical as string | undefined,
     date: data.date as string,
+    updated: ((data.updated as string) ?? (data.date as string)),
     tags: (data.tags as string[]) ?? [],
     readingTime: readingTime(content).text,
     thumbnail: (data.thumbnail as string) ?? "",
     thumbnailAlt: (data.thumbnailAlt as string) ?? (data.title as string),
+    markdown: content,
     html: processed.toString(),
     ...(data.video
       ? {

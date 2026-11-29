@@ -17,6 +17,17 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   // Tailwind output is small; inlining it removes the render-blocking stylesheet request
   experimental: { inlineCss: true },
+  // Backup for the Vercel domain setting: www always goes to the bare domain, same path
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.boobesh.com" }],
+        destination: "https://boobesh.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },

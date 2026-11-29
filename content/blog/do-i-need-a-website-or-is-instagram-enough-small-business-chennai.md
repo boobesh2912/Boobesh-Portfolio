@@ -1,6 +1,9 @@
 ---
 title: "Do I need a website or is Instagram enough? What small business owners in Chennai ask me first"
 excerpt: "The question I hear before any other: should I build a website or just post on Instagram? A straight answer from a content marketer in Chennai who has built websites for coaches, counsellors, a uniform maker and a fitness creator."
+seoTitle: "Website or Instagram for a Business?"
+seoDescription: "Do you need a website or is Instagram enough? A straight answer for Chennai small businesses: what each does well, what it cannot do and which to build first."
+canonical: "https://garitech.co.in/blog/do-i-need-a-website-or-is-instagram-enough"
 date: "2026-11-15"
 tags: ["website", "instagram", "small business", "chennai", "content marketing"]
 ---

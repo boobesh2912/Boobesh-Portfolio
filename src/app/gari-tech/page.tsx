@@ -9,9 +9,10 @@ import ContactButton from "@/components/ContactButton";
 import JsonLd, { breadcrumbSchema } from "@/components/JsonLd";
 import { agencyFaq, AGENCY_ID, LINKEDIN, SITE } from "@/content/entity";
 
-const TITLE = "Gari Tech: Content Marketing Agency in Chennai, Founded by Boobesh AG";
+const TITLE =
+  "Gari Tech: Content Marketing Agency in Chennai";
 const DESCRIPTION =
-  "Gari Tech is a content marketing agency in Chennai founded by Boobesh AG in 2024. Content strategy, Reels, social media, Meta Ads support, branding and WordPress websites for startups and small businesses.";
+  "Gari Tech is a content marketing agency in Chennai founded by Boobesh AG. Content strategy, Reels, social media and WordPress sites. See real work and reviews.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

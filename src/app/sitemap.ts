@@ -38,9 +38,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.5,
     })),
-    ...posts.map((post) => ({
+    // posts whose canonical points to another site are left out: the sitemap lists canonical URLs only
+    ...posts.filter((post) => !post.canonical).map((post) => ({
       url: `${BASE_URL}/blog/${post.slug}`,
-      lastModified: new Date(post.date),
+      lastModified: new Date(post.updated),
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),

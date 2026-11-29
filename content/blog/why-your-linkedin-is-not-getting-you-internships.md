@@ -1,6 +1,8 @@
 ---
 title: "Why your LinkedIn is not getting you internships"
 excerpt: "After LinkedIn sessions with 100+ college students, Boobesh AG found the problem was not learning LinkedIn. It was using it. A Build With Boo issue."
+seoTitle: "Why Your LinkedIn Gets No Internships"
+seoDescription: "After LinkedIn sessions with 100+ college students, the problem was not learning LinkedIn, it was using it. A Build With Boo issue by Boobesh AG."
 date: "2026-04-27"
 tags: ["newsletter", "build with boo", "linkedin", "students"]
 ---

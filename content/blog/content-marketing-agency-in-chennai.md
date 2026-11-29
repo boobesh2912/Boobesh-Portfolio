@@ -1,6 +1,9 @@
 ---
 title: "Content marketing agency in Chennai: what you actually get"
 excerpt: "What a content marketing agency in Chennai does, what the first 90 days should look like, and how it differs from a social media agency. Written by the founder of Gari Tech."
+seoTitle: "Content Marketing Agency in Chennai"
+seoDescription: "What a content marketing agency in Chennai does, what the first 90 days should look like and how it differs from a social media agency. By Gari Tech's founder."
+canonical: "https://garitech.co.in/blog/content-marketing-agency-in-chennai-what-you-get"
 date: "2026-09-30"
 tags: ["marketing agency", "chennai", "content marketing"]
 ---

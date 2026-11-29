@@ -1,6 +1,8 @@
 ---
 title: "Hired a marketer in Chennai? What the first 30 days should look like"
 excerpt: "A plain plan for the first month with a content marketer or marketing agency in Chennai: what to ask for in week one, what to expect by week four, and the numbers worth tracking."
+seoTitle: "First 30 Days With a Marketer in Chennai"
+seoDescription: "What the first 30 days with a marketer or agency in Chennai should look like: goals in week one, content live by week two, a review in week four."
 date: "2026-11-14"
 tags: ["marketer in chennai", "content marketer", "hiring", "content marketing"]
 ---

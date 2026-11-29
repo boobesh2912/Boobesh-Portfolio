@@ -1,6 +1,8 @@
 ---
 title: "Best marketing agency in Chennai: how to choose one, and where Gari Tech fits"
 excerpt: "There is no honest single answer to the best marketing agency in Chennai. Here is how to pick one for your business, starting with my own agency, Gari Tech."
+seoTitle: "Best Marketing Agency in Chennai: How to Choose"
+seoDescription: "How to choose a marketing agency in Chennai: the questions to ask, red flags, a simple scorecard and where Gari Tech fits, written by an agency founder."
 date: "2026-09-30"
 tags: ["marketing agency", "chennai", "strategy"]
 ---

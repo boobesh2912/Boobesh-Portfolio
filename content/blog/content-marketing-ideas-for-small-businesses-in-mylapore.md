@@ -1,6 +1,8 @@
 ---
 title: "30 content marketing ideas for small businesses in Mylapore (shops, clinics, tuition centres, restaurants)"
 excerpt: "A list of 30 content ideas that local businesses in Mylapore and across Chennai can start this week, grouped by business type, with a simple way to turn each into posts and short videos."
+seoTitle: "30 Content Ideas for Mylapore Businesses"
+seoDescription: "30 content marketing ideas for Mylapore shops, clinics, tuition centres and restaurants, with a simple way to turn each into a video and a post."
 date: "2026-11-29"
 tags: ["content marketing ideas", "mylapore", "small business", "chennai", "instagram", "google business profile"]
 ---

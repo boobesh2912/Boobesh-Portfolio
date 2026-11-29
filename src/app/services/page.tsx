@@ -7,9 +7,10 @@ import JsonLd, { breadcrumbSchema } from "@/components/JsonLd";
 import { SITE } from "@/content/entity";
 import { services } from "@/content/services";
 
-const TITLE = "Content marketing, website and social media services in Chennai | Gari Tech";
+const TITLE =
+  "Services in Chennai: Content, Social, Websites | Gari Tech";
 const DESCRIPTION =
-  "Everything Gari Tech does in Chennai: content marketing, social media management, Reels scripts and editing, WordPress websites, personal branding, design and Meta Ads support.";
+  "What Gari Tech does in Chennai: content marketing, social media, Reels scripts and editing, WordPress websites, personal branding, design and Meta Ads support.";
 const URL = `${SITE}/services`;
 
 export const metadata: Metadata = {

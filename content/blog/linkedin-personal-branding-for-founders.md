@@ -1,6 +1,8 @@
 ---
 title: "LinkedIn personal branding for founders: what I learned by staying consistent"
 excerpt: "How founders can build a personal brand on LinkedIn without becoming a guru: pick a lane, post on a rhythm, and stay past week two. From a student founder in Chennai."
+seoTitle: "LinkedIn Personal Branding for Founders"
+seoDescription: "How founders can build a personal brand on LinkedIn without becoming a guru: pick a lane, post on a rhythm and stay past week two. From a student founder."
 date: "2026-09-30"
 tags: ["linkedin", "personal branding", "founders"]
 ---

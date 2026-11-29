@@ -1,6 +1,8 @@
 ---
 title: "How to hire a content marketer in Chennai"
 excerpt: "A plain guide to hiring a content marketer in Chennai: freelancer, agency or in-house, what to check, what to put in writing, and the red flags. Written by one, so I tell you where I am biased."
+seoTitle: "How to Hire a Content Marketer in Chennai"
+seoDescription: "How to hire a content marketer in Chennai: freelancer, agency or in-house, what to check, what to put in writing and red flags. Written by one, bias stated."
 date: "2026-11-11"
 tags: ["content marketing", "chennai", "hiring", "marketing agency"]
 ---

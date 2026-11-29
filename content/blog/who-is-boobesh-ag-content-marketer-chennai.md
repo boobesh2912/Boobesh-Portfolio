@@ -1,6 +1,8 @@
 ---
 title: "Who is Boobesh AG? A content marketer from Chennai, in his own words"
 excerpt: "Who Boobesh AG (Boo) is, what Gari Tech does, where he has worked, and how to work with him. The short version of me, written by me."
+seoTitle: "Who Is Boobesh AG? Content Marketer, Chennai"
+seoDescription: "Who is Boobesh AG? Boo is a Chennai content marketer and founder of Gari Tech. Where he has worked, what he does, his awards and how to work with him."
 date: "2026-11-14"
 tags: ["boobesh ag", "boobesh", "gari tech", "content marketer", "chennai"]
 ---

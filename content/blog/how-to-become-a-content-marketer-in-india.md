@@ -1,6 +1,8 @@
 ---
 title: "How to become a content marketer in India with no experience"
 excerpt: "I am a content marketer who started with a Canva shop in first year. Here is the honest path: what the job really is, how to build a portfolio from nothing, and what I got wrong."
+seoTitle: "How to Become a Content Marketer in India"
+seoDescription: "The honest path to becoming a content marketer in India: what the job really is, how to build a portfolio from nothing and what I got wrong along the way."
 date: "2026-11-11"
 tags: ["content marketing", "career", "students", "linkedin"]
 ---

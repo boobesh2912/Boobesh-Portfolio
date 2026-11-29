@@ -19,7 +19,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const s = getService(slug);
   if (!s) return {};
-  const title = `${s.title} | Gari Tech`;
+  const title = `${s.metaTitle ?? s.title} | Gari Tech`;
   const url = `${SITE}/services/${s.slug}`;
   return {
     title: { absolute: title },

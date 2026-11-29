@@ -1,6 +1,8 @@
 ---
 title: "Marketing trends 2027 for Chennai businesses: what to start now (and what to ignore)"
 excerpt: "A practical list of what Chennai small businesses should start now for 2027, and what hype to ignore, covering AI search, video, reviews, community and measurement."
+seoTitle: "Marketing Trends 2027 for Chennai Businesses"
+seoDescription: "Marketing trends for 2027 and what Chennai businesses should start now, from Google Business Profile and reviews to original content, plus what to ignore."
 date: "2026-11-30"
 tags: ["marketing trends 2027", "chennai", "small business", "digital marketing", "boobesh ag"]
 ---

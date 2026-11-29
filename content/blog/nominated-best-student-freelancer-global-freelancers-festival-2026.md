@@ -1,6 +1,8 @@
 ---
 title: "I got nominated for Best Student Freelancer at the Global Freelancers Festival 2026"
 excerpt: "A Build With Boo issue about starting as a student freelancer, building Gari Tech step by step, and a nomination at the Global Freelancers Festival 2026 in Chennai."
+seoTitle: "Nominated: Best Student Freelancer 2026"
+seoDescription: "A Build With Boo issue on starting as a student freelancer, building Gari Tech step by step and a nomination at the Global Freelancers Festival 2026 in Chennai."
 date: "2026-02-17"
 tags: ["newsletter", "build with boo", "freelancing"]
 ---

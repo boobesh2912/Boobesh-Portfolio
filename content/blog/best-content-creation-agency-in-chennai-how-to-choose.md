@@ -1,6 +1,8 @@
 ---
 title: "Best content creation agency in Chennai: how to choose one that makes content people watch"
 excerpt: "Looking for the best content creation agency in Chennai? A plain guide to what content creation includes, what to ask, and the red flags, from an agency founder who tells you where he is biased."
+seoTitle: "Best Content Creation Agency in Chennai"
+seoDescription: "How to choose the best content creation agency in Chennai: what it includes, how to compare agencies, red flags to avoid and where Gari Tech fits."
 date: "2026-11-22"
 tags: ["best content creation agency in chennai", "content creation", "content marketing agency in chennai", "gari tech"]
 ---

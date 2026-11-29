@@ -7,9 +7,10 @@ import ContactButton from "@/components/ContactButton";
 import JsonLd, { breadcrumbSchema } from "@/components/JsonLd";
 import { LINKEDIN, tnFaq, PERSON_ID, SITE } from "@/content/entity";
 
-const TITLE = "Marketing Expert in Tamil Nadu: Boobesh AG, Founder of Gari Tech";
+const TITLE =
+  "Marketing Expert in Tamil Nadu: Boobesh AG, Gari Tech";
 const DESCRIPTION =
-  "Boobesh AG (Boo), a Chennai based content marketer and founder of Gari Tech, helps startups, small businesses and personal brands across Tamil Nadu with content strategy, Reels, LinkedIn and newsletters.";
+  "Boobesh AG (Boo), a Chennai content marketer and founder of Gari Tech, helps startups and small businesses across Tamil Nadu with content, Reels and LinkedIn.";
 const URL = `${SITE}/marketing-expert-in-tamil-nadu`;
 
 export const metadata: Metadata = {

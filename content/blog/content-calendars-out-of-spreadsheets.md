@@ -1,6 +1,8 @@
 ---
 title: "why I stopped running content calendars out of a spreadsheet"
 excerpt: "Spreadsheets are great at tracking dates. They are terrible at protecting an idea long enough for it to become good content. Here is what changed my process."
+seoTitle: "Why I Stopped Using a Content Calendar Sheet"
+seoDescription: "Spreadsheets track dates well but are terrible at protecting an idea long enough to become good content. Here is what changed my content planning process."
 date: "2026-05-14"
 tags: ["process", "content"]
 ---

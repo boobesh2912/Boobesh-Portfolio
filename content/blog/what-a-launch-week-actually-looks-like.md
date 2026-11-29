@@ -1,6 +1,8 @@
 ---
 title: "what a launch week actually looks like from the inside"
 excerpt: "Not the highlight reel. The actual week, hour by hour, including the part where the dashboard breaks and nobody notices for twenty minutes."
+seoTitle: "What a Launch Week Actually Looks Like"
+seoDescription: "Not the highlight reel. The actual launch week, hour by hour, including the part where the dashboard breaks and nobody notices for twenty minutes."
 date: "2026-04-01"
 tags: ["campaigns", "behind the scenes"]
 ---

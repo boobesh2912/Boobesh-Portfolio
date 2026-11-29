@@ -1,6 +1,8 @@
 ---
 title: "How to start a newsletter as a student in India"
 excerpt: "I write the Build With Boo newsletter while in college. Here is how to start one from zero: pick one reader, start plain, write like you talk, and choose a platform without overthinking it."
+seoTitle: "How to Start a Newsletter as a Student"
+seoDescription: "I write the Build With Boo newsletter in college. How to start one from zero: pick one reader, start plain, write like you talk and choose a platform fast."
 date: "2026-11-11"
 tags: ["newsletter", "writing", "students", "content marketing"]
 ---

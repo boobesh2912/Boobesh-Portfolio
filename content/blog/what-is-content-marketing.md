@@ -1,6 +1,8 @@
 ---
 title: "What is content marketing? A plain answer for founders and students"
 excerpt: "Content marketing is making useful things people want to read or watch, so they trust you before they buy. What it is, how it works and how to start."
+seoTitle: "What Is Content Marketing? A Plain Answer"
+seoDescription: "Content marketing is making useful things people want to read or watch, so they trust you before they buy. What it is, how it works and how to start."
 date: "2026-09-30"
 tags: ["content marketing", "basics", "strategy"]
 ---

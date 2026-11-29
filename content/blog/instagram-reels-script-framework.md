@@ -1,6 +1,8 @@
 ---
 title: "How to write Instagram Reels scripts: a four part framework"
 excerpt: "A simple framework for writing Instagram Reels scripts that people watch to the end: hook, setup, payoff and next step, with a worked example."
+seoTitle: "How to Write an Instagram Reels Script"
+seoDescription: "How to write an Instagram Reels script in 5 steps: a strong hook, one clear point and a close that drives action. Free framework with examples."
 date: "2026-09-30"
 tags: ["instagram", "reels", "content marketing"]
 ---

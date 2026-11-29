@@ -1,6 +1,8 @@
 ---
 title: "Build With Boo: notes from a confused college student who is trying to build something instead of just thinking about it"
 excerpt: "The first Build With Boo newsletter. Who Boobesh AG is, honestly: a college student in Chennai who tries a lot, fails at plenty, and writes down what he learns."
+seoTitle: "Build With Boo: Notes From a Confused Student"
+seoDescription: "The first Build With Boo newsletter: who Boobesh AG honestly is, a Chennai college student who tries a lot, fails at plenty and writes down what he learns."
 date: "2026-01-15"
 tags: ["newsletter", "build with boo", "college"]
 ---

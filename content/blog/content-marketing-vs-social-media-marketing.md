@@ -1,6 +1,8 @@
 ---
 title: "Content marketing vs social media marketing: what is the difference?"
 excerpt: "Content marketing decides what you say. Social media marketing is one place you say it. The difference, with examples, and which one your business needs first."
+seoTitle: "Content Marketing vs Social Media Marketing"
+seoDescription: "What is the difference between content marketing and social media marketing? A plain explanation with examples and how to pick which to start with."
 date: "2026-09-30"
 tags: ["content marketing", "social media", "basics"]
 ---

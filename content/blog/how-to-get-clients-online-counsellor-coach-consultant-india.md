@@ -1,6 +1,9 @@
 ---
 title: "How to get clients online as a counsellor, coach or consultant in India: what I learned building their websites and content"
 excerpt: "A practical guide for counsellors, coaches and independent consultants who want clients online, based on building websites and content for people in exactly that position, including my first client."
+seoTitle: "Get Clients Online as a Coach or Counsellor"
+seoDescription: "How counsellors, coaches and consultants in India can get clients online: a clear promise, a simple website, one channel and a 30 day plan from real projects."
+canonical: "https://garitech.co.in/blog/how-to-get-clients-online-as-a-counsellor-coach-or-consultant"
 date: "2026-11-15"
 tags: ["clients", "counsellor", "coach", "consultant", "personal branding", "content marketing"]
 ---

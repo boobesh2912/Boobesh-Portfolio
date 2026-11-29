@@ -27,9 +27,9 @@ const manrope = Manrope({
 });
 
 const TITLE =
-  "Boobesh AG | Content Marketer in Chennai, Founder of Gari Tech";
+  "Boobesh AG: Content Marketer in Chennai, Gari Tech Founder";
 const DESCRIPTION =
-  "Boobesh AG (Boo) is a content marketer and young entrepreneur from Chennai, and the founder of Gari Tech, a content marketing agency. Marketing Manager at Your College Senior. LinkedIn: linkedin.com/in/boobesh2912.";
+  "Boobesh AG (Boo) is a Chennai content marketer and young entrepreneur, founder of Gari Tech and Marketing Manager at Your College Senior. See his work.";
 
 
 export const metadata: Metadata = {
@@ -112,7 +112,8 @@ const jsonLd = {
         name: "Content marketer",
         occupationLocation: { "@type": "City", name: "Chennai" },
       },
-      jobTitle: "Entrepreneur, Content Marketer and Founder of Gari Tech",
+      jobTitle: "Content Marketer",
+      address: { "@type": "PostalAddress", addressLocality: "Chennai", addressRegion: "Tamil Nadu", addressCountry: "IN" },
       description: DESCRIPTION,
       nationality: "Indian",
       homeLocation: {

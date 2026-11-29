@@ -1,6 +1,8 @@
 ---
 title: "Content marketing in Chennai in 2026: what is working for small businesses right now"
 excerpt: "A practical guide to content marketing in Chennai in 2026: short video, LinkedIn, repurposing and writing for AI search, with a simple plan a small business can start this week."
+seoTitle: "Content Marketing in Chennai: 2026 Guide"
+seoDescription: "What is working in content marketing in Chennai in 2026: short video, LinkedIn, repurposing and writing for AI search, with a plan to start this week."
 date: "2026-11-29"
 tags: ["content marketing in chennai", "content marketing 2026", "small business", "linkedin", "reels", "boobesh ag"]
 ---

@@ -1,6 +1,8 @@
 ---
 title: "Content marketing strategy for startups: a seven step plan"
 excerpt: "A practical content marketing strategy for startups with no big budget. Seven steps, from picking one customer to reviewing what worked, from a founder who has done it."
+seoTitle: "Content Marketing Strategy for Startups"
+seoDescription: "A practical content marketing strategy for startups with no big budget: seven steps, from picking one customer to reviewing what worked, from a founder."
 date: "2026-09-30"
 tags: ["content marketing", "startups", "strategy"]
 ---

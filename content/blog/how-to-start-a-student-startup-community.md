@@ -1,6 +1,8 @@
 ---
 title: "How to start a student startup community (and why mine stopped)"
 excerpt: "I started the Start The Up student community in 2025, ran four webinars, and then it stopped. Here is how to start one, what the good communities I joined did differently, and what I would test next time."
+seoTitle: "How to Start a Student Startup Community"
+seoDescription: "I started the Start The Up community in 2025, ran four webinars, then it stopped. How to start one, what good communities did differently and what I would test."
 date: "2026-11-11"
 tags: ["community", "startups", "students", "entrepreneurship"]
 ---

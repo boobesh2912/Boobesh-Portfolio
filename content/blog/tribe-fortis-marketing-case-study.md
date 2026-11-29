@@ -1,6 +1,8 @@
 ---
 title: "Tribe Fortis marketing case study: four months as Marketing Lead, and what I would do differently"
 excerpt: "An honest case study of leading marketing at fitness brand Tribe Fortis from June to September 2026: the team, the content, what fell short and what I learned."
+seoTitle: "Tribe Fortis Marketing Case Study"
+seoDescription: "An honest case study of leading marketing at fitness brand Tribe Fortis from June to September 2026: the team, the content, what fell short and what I learned."
 date: "2026-11-11"
 tags: ["case study", "tribe fortis", "marketing lead", "lessons"]
 ---

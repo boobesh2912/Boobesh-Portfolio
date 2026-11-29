@@ -1,6 +1,8 @@
 ---
 title: "Content marketer in Chennai in 2027: the skills that matter and how to hire one"
 excerpt: "What a content marketer in Chennai should be able to do in 2027, from short video and LinkedIn to writing for AI search and measuring results, plus a hiring checklist."
+seoTitle: "Content Marketer in Chennai 2027: Skills"
+seoDescription: "The six skills a content marketer in Chennai needs in 2027, from strategy and short video to writing for AI search, plus a checklist for hiring one."
 date: "2026-11-30"
 tags: ["content marketer in chennai", "content marketer 2027", "marketer in chennai", "hiring", "boobesh ag"]
 ---

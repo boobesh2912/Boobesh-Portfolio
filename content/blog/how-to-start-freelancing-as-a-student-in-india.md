@@ -1,6 +1,8 @@
 ---
 title: "How to start freelancing as a student in India"
 excerpt: "I started freelancing in my first year of college in Chennai. Here is how I got my first client with zero portfolio, what I charged, and the client I should have said no to."
+seoTitle: "Freelancing as a Student: Get Your First Client"
+seoDescription: "Want to freelance in college? How I got my first client with no portfolio, what I charged, what I got wrong and a simple plan for your first 30 days."
 date: "2026-11-11"
 tags: ["freelancing", "students", "gari tech", "entrepreneurship"]
 ---

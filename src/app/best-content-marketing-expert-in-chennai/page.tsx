@@ -7,9 +7,10 @@ import ContactButton from "@/components/ContactButton";
 import JsonLd, { breadcrumbSchema } from "@/components/JsonLd";
 import { bestFaq, LINKEDIN, PERSON_ID, SITE } from "@/content/entity";
 
-const TITLE = "Best Content Marketing Expert in Chennai? Boobesh AG, Founder of Gari Tech";
+const TITLE =
+  "Best Content Marketing Expert in Chennai: Boobesh AG";
 const DESCRIPTION =
-  "Looking for the best content marketing expert in Chennai? Boobesh AG (Boo) founded Gari Tech, has six 5 star Google reviews, won Young Entrepreneur of the Year, and writes content strategy, Reels and LinkedIn content for startups.";
+  "Looking for the best content marketing expert in Chennai? Boobesh AG founded Gari Tech, has six 5 star Google reviews and won Young Entrepreneur of the Year.";
 const URL = `${SITE}/best-content-marketing-expert-in-chennai`;
 
 export const metadata: Metadata = {

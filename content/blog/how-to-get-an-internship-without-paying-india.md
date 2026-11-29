@@ -1,6 +1,8 @@
 ---
 title: "How to get an internship in India without paying anyone"
 excerpt: "A student's guide to finding a real internship in India without paying a fee: how I found mine by cold email and LinkedIn, how fake internships work, and what to do if you get scammed."
+seoTitle: "Get an Internship in India Without Paying"
+seoDescription: "A student's guide to a real internship in India without a fee: how I found mine by cold email and LinkedIn, how fake internships work and what to do if scammed."
 date: "2026-11-11"
 tags: ["internships", "students", "linkedin", "scams"]
 ---

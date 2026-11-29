@@ -1,6 +1,8 @@
 ---
 title: "How I started Gari Tech as a student entrepreneur in Chennai"
 excerpt: "The honest story of starting a content marketing agency in my first year of college in Chennai: a Canva shop, a small lie about WordPress, and what actually paid the bills."
+seoTitle: "How I Started Gari Tech as a Student"
+seoDescription: "The honest story of starting a content marketing agency in my first year of college in Chennai: a Canva shop, a small WordPress fib and what paid the bills."
 date: "2026-09-30"
 tags: ["founder story", "gari tech", "entrepreneurship"]
 ---

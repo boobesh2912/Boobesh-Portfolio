@@ -1,6 +1,8 @@
 ---
 title: "Gari Tech case studies: websites and marketing for real clients"
 excerpt: "Five real Gari Tech projects, the websites for Speak With Ikigai, Pranav Mahi, Essential Counselling Center and XY Digital Axis, plus marketing for Zancafe, with client quotes."
+seoTitle: "Gari Tech Case Studies: Real Client Work"
+seoDescription: "Five Gari Tech projects: websites for Speak With Ikigai, Pranav Mahi, Essential Counselling Center and XY Digital Axis, plus Zancafe marketing, with quotes."
 date: "2026-09-30"
 tags: ["case study", "gari tech", "websites"]
 video: "/videos/tejasvi-speak-with-ikigai-review.mp4"

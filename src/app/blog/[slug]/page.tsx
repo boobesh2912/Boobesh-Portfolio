@@ -7,6 +7,8 @@ import Footer from "@/components/Footer";
 import { getAllPosts, getAllSlugs, getPostBySlug } from "@/lib/blog";
 import { LINKEDIN } from "@/content/entity";
 import VideoReview from "@/components/VideoReview";
+import JsonLd, { breadcrumbSchema, faqSchema } from "@/components/JsonLd";
+import { faqFromMarkdown } from "@/lib/faq-from-markdown";
 
 export async function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
@@ -20,16 +22,20 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = await getPostBySlug(slug);
   if (!post) return {};
+  const title = post.seoTitle ?? post.title;
+  const description = post.seoDescription ?? post.excerpt;
+  const url = post.canonical ?? `https://boobesh.com/blog/${slug}`;
   return {
-    title: post.title,
-    description: post.excerpt,
-    alternates: { canonical: `https://boobesh.com/blog/${slug}` },
+    title,
+    description,
+    alternates: { canonical: url },
     openGraph: {
-      title: post.title,
-      description: post.excerpt,
+      title,
+      description,
       type: "article",
-      publishedTime: post.date,
-      url: `https://boobesh.com/blog/${slug}`,
+      publishedTime: `${post.date}T09:00:00+05:30`,
+      modifiedTime: `${post.updated}T09:00:00+05:30`,
+      url,
     },
   };
 }
@@ -58,22 +64,30 @@ export default async function BlogPostPage({
     headline: post.title,
     description: post.excerpt,
     datePublished: `${post.date}T09:00:00+05:30`,
+    dateModified: `${post.updated}T09:00:00+05:30`,
     author: { "@id": "https://boobesh.com/#person" },
     publisher: { "@id": "https://boobesh.com/#person" },
-    mainEntityOfPage: `https://boobesh.com/blog/${slug}`,
+    mainEntityOfPage: post.canonical ?? `https://boobesh.com/blog/${slug}`,
     inLanguage: "en-IN",
-    ...(post.thumbnail
-      ? { image: `https://boobesh.com${post.thumbnail}` }
-      : {}),
-    url: `https://boobesh.com/blog/${slug}`,
+    image: post.thumbnail
+      ? `https://boobesh.com${post.thumbnail}`
+      : "https://boobesh.com/opengraph-image",
+    url: post.canonical ?? `https://boobesh.com/blog/${slug}`,
   };
+
+  const faq = faqFromMarkdown(post.markdown);
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      <JsonLd data={jsonLd} />
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", url: "https://boobesh.com" },
+          { name: "Blog", url: "https://boobesh.com/blog" },
+          { name: post.title, url: `https://boobesh.com/blog/${slug}` },
+        ])}
       />
+      {faq.length > 0 && <JsonLd data={faqSchema(faq)} />}
       <NavBar />
       <main className="flex-1 px-4 py-16 sm:px-8">
         <article className="mx-auto max-w-2xl">

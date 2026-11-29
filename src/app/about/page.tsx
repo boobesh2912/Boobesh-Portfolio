@@ -7,9 +7,10 @@ import JsonLd, { breadcrumbSchema } from "@/components/JsonLd";
 import { aboutFaq, LINKEDIN, PERSON_ID, SITE, SOCIALS } from "@/content/entity";
 import { roles } from "@/content/experience";
 
-const TITLE = "Boobesh AG (Boo): Content Marketer and Founder of Gari Tech, Chennai";
+const TITLE =
+  "Boobesh AG (Boo): Content Marketer in Chennai";
 const DESCRIPTION =
-  "Boobesh AG, known as Boo, is a content marketer and young entrepreneur from Chennai. Founder of Gari Tech, Marketing Manager at Your College Senior. Panimalar Engineering College, B.Tech CSBS.";
+  "Boobesh AG, known as Boo, is the founder of Gari Tech, a content marketer and a young entrepreneur from Chennai. His story, work, awards and how to hire him.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

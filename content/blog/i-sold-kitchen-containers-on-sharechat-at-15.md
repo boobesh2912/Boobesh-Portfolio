@@ -1,6 +1,8 @@
 ---
 title: "I sold kitchen containers on ShareChat at 15, then spent the money on five pairs of sunglasses"
 excerpt: "How a tablet meant for online classes, my mom's ShareChat habit and a search for 'how to make money online' became my first sales job. And what I did with the first money, which was not smart."
+seoTitle: "I Sold Kitchen Containers on ShareChat at 15"
+seoDescription: "How a tablet for online classes, my mom's ShareChat habit and one search became my first sales job, and why I spent the money on five pairs of sunglasses."
 date: "2026-11-21"
 tags: ["boobesh ag", "student entrepreneur", "reselling", "personal story", "chennai"]
 ---

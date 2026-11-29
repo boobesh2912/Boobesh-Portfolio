@@ -3,6 +3,7 @@ title: "Getting a WordPress website built in Chennai: what to ask before you pay
 excerpt: "Eight questions to ask any web developer or agency in Chennai before you hire them for a WordPress website, from someone who builds them at Gari Tech."
 seoTitle: "WordPress Website in Chennai: What to Ask"
 seoDescription: "Eight questions to ask any web developer or agency in Chennai before you hire them for a WordPress website, from someone who builds them at Gari Tech."
+canonical: "https://garitech.co.in/blog/what-to-ask-before-getting-a-wordpress-website-built-in-chennai"
 date: "2026-09-30"
 tags: ["websites", "wordpress", "chennai"]
 ---

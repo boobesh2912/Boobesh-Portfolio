@@ -3,6 +3,7 @@ title: "LinkedIn personal branding for founders: what I learned by staying consi
 excerpt: "How founders can build a personal brand on LinkedIn without becoming a guru: pick a lane, post on a rhythm, and stay past week two. From a student founder in Chennai."
 seoTitle: "LinkedIn Personal Branding for Founders"
 seoDescription: "How founders can build a personal brand on LinkedIn without becoming a guru: pick a lane, post on a rhythm and stay past week two. From a student founder."
+canonical: "https://garitech.co.in/blog/linkedin-personal-branding-for-founders-30-day-plan"
 date: "2026-09-30"
 tags: ["linkedin", "personal branding", "founders"]
 ---

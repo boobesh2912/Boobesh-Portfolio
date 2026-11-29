@@ -3,6 +3,7 @@ title: "How to get your small business recommended by ChatGPT and Google AI (a p
 excerpt: "Answer engine optimisation and generative engine optimisation explained simply: what actually helps ChatGPT, Google AI Overviews and Perplexity mention your business, and a checklist you can follow this week."
 seoTitle: "Get Your Business Recommended by ChatGPT and AI"
 seoDescription: "A practical GEO and AEO checklist to get a small business recommended by ChatGPT, Google AI Overviews and Perplexity: clear answers, proof, consistent details."
+canonical: "https://garitech.co.in/blog/how-to-get-your-business-recommended-by-chatgpt-and-google-ai"
 date: "2026-11-29"
 tags: ["geo", "aeo", "ai search", "chatgpt", "small business", "chennai", "boobesh ag"]
 ---

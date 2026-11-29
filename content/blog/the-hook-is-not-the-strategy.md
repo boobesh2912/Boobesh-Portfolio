@@ -26,6 +26,8 @@ The pieces that carry weight rarely make it into a screenshot.
 
 None of that is flashy. All of it is the reason a campaign performs past week one instead of spiking and disappearing.
 
+For a step by step way to write one, use this [Instagram Reels script framework](https://garitech.co.in/blog/instagram-reels-script-framework).
+
 ## the marketer's job
 
 My job is not to write clever lines, although I enjoy that part. My job is to make sure the clever line is attached to something worth reading next. Positioning first, structure second, hook last. Always in that order, never the other way around.

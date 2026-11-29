@@ -25,6 +25,8 @@ I moved to a system built around three stages instead of one grid.
 
 The calendar still exists. It just governs the last stage instead of the whole process. Dates stopped being the thing that decided what got made, and started being the thing that decided when finished work goes out.
 
+Each Reel on the calendar can follow the hook, point and close structure in this [Instagram Reels script framework](https://garitech.co.in/blog/instagram-reels-script-framework).
+
 ## the marketer's takeaway
 
 Content strategy is not a scheduling problem, it is a triage problem. Your job is to protect the handful of ideas that are actually good from the pressure of a calendar that wants everything to look the same. Build the system that does that, and the spreadsheet becomes what it was always meant to be. A calendar, not a brain.

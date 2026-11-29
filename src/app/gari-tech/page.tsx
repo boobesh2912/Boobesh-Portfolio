@@ -71,7 +71,11 @@ export default function GariTechPage() {
               </Link>{" "}
               in February 2024. It does content marketing, social media,
               branding and WordPress websites for startups, small businesses
-              and personal brands.
+              and personal brands. Its own website is{" "}
+              <a href="https://garitech.co.in" target="_blank" rel="noopener" className="font-semibold text-coral-deep underline">
+                garitech.co.in
+              </a>
+              .
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -82,9 +86,9 @@ export default function GariTechPage() {
                 href="https://garitech.co.in"
                 target="_blank"
                 rel="noopener"
-                className="rounded-full border border-line px-7 py-3.5 font-body text-sm font-semibold text-ink transition-colors hover:border-coral hover:text-coral"
+                className="rounded-full border border-coral bg-coral/10 px-7 py-3.5 font-body text-sm font-semibold text-coral-deep transition-colors hover:bg-coral hover:text-[#fff8ec]"
               >
-                garitech.co.in
+                Visit garitech.co.in →
               </a>
               <a
                 href={LINKEDIN}

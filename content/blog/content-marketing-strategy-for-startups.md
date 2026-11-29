@@ -35,6 +35,8 @@ Decide the smallest rhythm you will not skip. Two posts a week that actually go 
 
 One long video or article can become a handful of posts, a short clip and a newsletter section. Making one idea travel is the cheapest growth habit there is. It is most of what I do for Your College Senior.
 
+Short video is the easiest place to start, with this [Instagram Reels script framework](https://garitech.co.in/blog/instagram-reels-script-framework).
+
 ## 7. Review monthly, in writing
 
 Once a month, list which posts got replies, saves, shares or enquiries. Write two sentences on what they had in common. Make more of that next month. This takes twenty minutes and most teams skip it.

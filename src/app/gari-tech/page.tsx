@@ -111,8 +111,33 @@ export default function GariTechPage() {
                 </li>
               ))}
             </ul>
-            <p className="mt-4 font-body text-[15px] text-ink-soft">
-              Each one has its own page:{" "}
+            <h2 className="mt-16 font-display text-2xl font-semibold text-ink">
+              The CHAI check every post has to pass
+            </h2>
+            <p className="mt-3 font-body text-[16px] leading-[1.8] text-ink-soft">
+              CHAI comes from the chai stall: you notice it, it keeps you there, you say what you want and you come back
+              tomorrow. Every Gari Tech post has to pass all four.
+            </p>
+            <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+              {[
+                ["Catch", "Does it stop the scroll in the first line?"],
+                ["Hold", "Does it keep the reader to the end?"],
+                ["Ask", "Does it ask for one clear next step?"],
+                ["Invite back", "Is there a reason to come back for the next one?"],
+              ].map(([t, d]) => (
+                <li key={t} className="rounded-2xl border border-line bg-paper p-5">
+                  <h3 className="font-display text-lg font-semibold text-ink">{t}</h3>
+                  <p className="mt-1 font-body text-[15px] leading-relaxed text-ink-soft">{d}</p>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-5 font-body text-[15px] leading-[1.8] text-ink-soft">
+              The Gari Tech logo is a G drawn as a road that ends in an arrow. The line that goes with it:
+              &ldquo;You know where you&rsquo;re going. We know the route.&rdquo;
+            </p>
+
+            <p className="mt-10 font-body text-[15px] text-ink-soft">
+              Each service has its own page:{" "}
               <Link href="/services" className="text-coral-deep underline">see all Gari Tech services in Chennai</Link>.
             </p>
 

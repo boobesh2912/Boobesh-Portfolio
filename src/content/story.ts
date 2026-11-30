@@ -162,6 +162,20 @@ export const storySections: StorySection[] = [
     ],
   },
   {
+    heading: "a few things nobody asked about",
+    paragraphs: [
+      "**Gari is my parents.** GA is for Ganesan, my father, and RI is for Bhuvaneshwari, my mother. The agency has their names in it, and I like that more than any logo.",
+      "**I used to tap my foot on stage.** Nervous habit, very visible. Tejasvi coached me through it, and now I sit on panels. On 27 November 2026 I sat inside the StartupTN office in Nandanam as a panel guest, a place I used to only look at from outside.",
+      "**I tried coding and struggled.** I chose marketing because, in my own words, it is never the same job twice.",
+      "**I learn from patterns more than courses.** Like why people say \"Ola\" for any auto and \"Rapido\" for any bike. That is branding doing its job, and nobody taught it in a classroom.",
+      "**I was down with fever for two weeks** and learned that sacrificing sleep for a startup is not worth it. Boring lesson. Real lesson.",
+      "**I batch.** I can shoot about 10 reels in one day if I plan them first. I keep a second brain in Obsidian called BooOS, and before big decisions I hold \"board meetings\" with an imaginary AI advisory board, with chairs for Naval, Alex Hormozi, Dan Koe, Gary Vee, Seth Godin and a few others.",
+      "**The numbers from my own calls:** across about 106,000 words of recorded calls I said \"okay\" 1,775 times, asked 1,008 questions and used 12 exclamation marks. I ask a lot more than I exclaim.",
+      "**I went to 3 Nest Social events in 9 days:** two Walk and Talks and a Book Club. I have finished 2 books, and my third is A Man Called Ove, which I ordered after reading 31 pages.",
+      "**I run a Tamil YouTube channel**, Dreams of Boo, for vlogs, life lessons and motivation.",
+    ],
+  },
+  {
     heading: "what I am doing right now",
     paragraphs: [
       "Right now I run content marketing at Your College Senior and StoryIt, do marketing for Proof, and keep Gari Tech going. Until the end of September I also led marketing at Tribe Fortis, which did not go as well as I wanted, and I wrote about it honestly on the blog. I am also interning as a backend developer, mostly Python and FastAPI, learning how systems hold up in real projects.",

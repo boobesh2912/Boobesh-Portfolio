@@ -57,8 +57,8 @@ const stamps = [
   },
   {
     label: "YouTube",
-    handle: "@dreamsofboo",
-    href: "https://www.youtube.com/@dreamsofboo",
+    handle: "@boobeshganesan",
+    href: "https://www.youtube.com/@boobeshganesan",
     value: "₹7",
     note: "long form, eventually",
     ink: "text-coral",
@@ -148,6 +148,16 @@ export default function StampSocials() {
             </Reveal>
           ))}
         </div>
+        <p className="mt-10 text-center font-body text-sm text-ink-soft">
+          <a
+            href="https://www.instagram.com/reel/Df6166VJd7S/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-coral-deep underline"
+          >
+            Watch one of my reels on Instagram →
+          </a>
+        </p>
       </div>
     </section>
   );

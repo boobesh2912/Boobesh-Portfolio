@@ -37,9 +37,9 @@ const channels = [
   {
     n: "04",
     label: "YOUTUBE",
-    href: "https://www.youtube.com/@dreamsofboo",
+    href: "https://www.youtube.com/@boobeshganesan",
     line: "the one I keep promising to take seriously",
-    sub: "@dreamsofboo",
+    sub: "@boobeshganesan",
     tint: "from-[#5c2018] to-[#280d09]",
   },
 ];

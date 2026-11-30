@@ -182,8 +182,8 @@ export default function AboutPage() {
               </li>
               <li>
                 YouTube:{" "}
-                <a href="https://www.youtube.com/@dreamsofboo" rel="me noopener" target="_blank" className="text-coral-deep underline">
-                  @dreamsofboo
+                <a href="https://www.youtube.com/@boobeshganesan" rel="me noopener" target="_blank" className="text-coral-deep underline">
+                  @boobeshganesan
                 </a>
               </li>
             </ul>

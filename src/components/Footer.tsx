@@ -8,7 +8,7 @@ const stamps = [
   { label: "linkedin", href: "https://www.linkedin.com/in/boobesh2912" },
   { label: "x", href: "https://www.x.com/buildwithboo" },
   { label: "instagram", href: "https://www.instagram.com/boobeshganesan" },
-  { label: "youtube", href: "https://www.youtube.com/@dreamsofboo" },
+  { label: "youtube", href: "https://www.youtube.com/@boobeshganesan" },
 ];
 
 export default function Footer() {

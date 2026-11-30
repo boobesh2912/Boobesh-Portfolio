@@ -13,7 +13,7 @@ export const SOCIALS = [
   LINKEDIN,
   "https://www.x.com/buildwithboo",
   "https://www.instagram.com/boobeshganesan",
-  "https://www.youtube.com/@dreamsofboo",
+  "https://www.youtube.com/@boobeshganesan",
 ];
 
 export type Faq = { q: string; a: string };
@@ -41,7 +41,7 @@ export const aboutFaq: Faq[] = [
   },
   {
     q: "What is Boobesh AG's LinkedIn?",
-    a: "Boobesh AG's LinkedIn is linkedin.com/in/boobesh2912. It is the platform he has posted on most consistently. He is also on X and Instagram as @buildwithboo and @boobeshganesan, and on YouTube as @dreamsofboo.",
+    a: "Boobesh AG's LinkedIn is linkedin.com/in/boobesh2912. It is the platform he has posted on most consistently. He is also on X and Instagram as @buildwithboo and @boobeshganesan, and on YouTube as @boobeshganesan.",
   },
   {
     q: "Who is Boo, and what is buildwithboo?",

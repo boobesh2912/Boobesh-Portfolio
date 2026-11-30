@@ -5,8 +5,8 @@ import TiltCard from "@/components/TiltCard";
 
 const stats = [
   {
-    value: "5 things",
-    label: "YCS, StoryIt, Proof, Gari Tech and Start The Up. Yes, at the same time.",
+    value: "₹1,500",
+    label: "what my first website paid. Too little, and the best lesson I paid for.",
     tone: "bg-coral/12 border-coral/30",
   },
   {

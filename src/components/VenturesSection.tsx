@@ -15,9 +15,10 @@ const ventures = [
     name: "Proof",
     status: "I run the marketing",
     body: "A place where engineers keep a public log instead of a résumé. My job is getting it in front of the right people on LinkedIn and X, which is harder than it sounds when the product's whole pitch is that résumés are dead.",
-    shot: "/shots/proof.png",
+    shot: null,
     logo: false,
-    href: "https://proof.zeromaintenanceengineer.in/",
+    href: "/work/proof-social",
+    linkLabel: "read the case study",
   },
   {
     name: "StoryIt",
@@ -102,7 +103,7 @@ export default function VenturesSection() {
                       : { target: "_blank", rel: "noopener noreferrer" })}
                     className="mt-4 font-body text-sm font-semibold text-coral-deep hover:underline"
                   >
-                    open {v.name} →
+                    {"linkLabel" in v && v.linkLabel ? v.linkLabel : `open ${v.name}`} →
                   </a>
                 )}
               </div>

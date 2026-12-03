@@ -136,6 +136,15 @@ export default function GariTechPage() {
               &ldquo;You know where you&rsquo;re going. We know the route.&rdquo;
             </p>
 
+            <p className="mt-6 font-body text-[16px] leading-[1.8] text-ink-soft">
+              Websites built so far include sites for a caf&eacute;, two psychologists, a coach, a fitness coach and a
+              course seller. Latest case study:{" "}
+              <Link href="/work/hiring-platform-social" className="text-coral-deep underline">
+                128 posts in 88 days for a hiring-platform startup
+              </Link>
+              .
+            </p>
+
             <p className="mt-10 font-body text-[15px] text-ink-soft">
               Each service has its own page:{" "}
               <Link href="/services" className="text-coral-deep underline">see all Gari Tech services in Chennai</Link>.

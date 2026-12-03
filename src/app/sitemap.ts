@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/content-marketer-in-chennai`, lastModified: UPDATED, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/best-content-marketing-expert-in-chennai`, lastModified: UPDATED, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/marketing-expert-in-tamil-nadu`, lastModified: UPDATED, changeFrequency: "monthly", priority: 0.9 },
-    { url: `${BASE_URL}/work/hiring-platform-social`, lastModified: new Date("2026-12-03"), changeFrequency: "yearly", priority: 0.7 },
+    { url: `${BASE_URL}/work/proof-social`, lastModified: new Date("2026-12-03"), changeFrequency: "yearly", priority: 0.7 },
     { url: `${BASE_URL}/services`, lastModified: UPDATED, changeFrequency: "monthly", priority: 0.9 },
     ...services.map((s) => ({
       url: `${BASE_URL}/services/${s.slug}`,

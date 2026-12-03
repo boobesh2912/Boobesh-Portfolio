@@ -20,6 +20,7 @@ const nextConfig: NextConfig = {
   // Backup for the Vercel domain setting: www always goes to the bare domain, same path
   async redirects() {
     return [
+      { source: "/work/hiring-platform-social", destination: "/work/proof-social", permanent: true },
       {
         source: "/:path*",
         has: [{ type: "host", value: "www.boobesh.com" }],

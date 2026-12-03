@@ -139,8 +139,8 @@ export default function GariTechPage() {
             <p className="mt-6 font-body text-[16px] leading-[1.8] text-ink-soft">
               Websites built so far include sites for a caf&eacute;, two psychologists, a coach, a fitness coach and a
               course seller. Latest case study:{" "}
-              <Link href="/work/hiring-platform-social" className="text-coral-deep underline">
-                128 posts in 88 days for a hiring-platform startup
+              <Link href="/work/proof-social" className="text-coral-deep underline">
+                128 posts in 88 days for Proof
               </Link>
               .
             </p>

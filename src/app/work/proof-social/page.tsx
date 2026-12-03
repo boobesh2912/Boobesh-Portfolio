@@ -6,11 +6,11 @@ import ContactButton from "@/components/ContactButton";
 import JsonLd, { breadcrumbSchema } from "@/components/JsonLd";
 import { AGENCY_ID, PERSON_ID, SITE } from "@/content/entity";
 
-const H1 = "128 posts in 88 days: building a social voice for a hiring-platform startup";
-const TITLE = "128 Posts in 88 Days: A Social Voice for a Startup";
+const H1 = "128 posts in 88 days: building a social voice for Proof, a hiring platform";
+const TITLE = "128 Posts in 88 Days: A Social Voice for Proof";
 const DESCRIPTION =
-  "How I wrote and designed 128 LinkedIn and X posts for a hiring-platform startup's two brands in 88 days, and what the numbers taught me about content.";
-const URL = `${SITE}/work/hiring-platform-social`;
+  "How I wrote and designed 128 LinkedIn and X posts for Proof, a hiring platform's two brands, in 88 days, and what the numbers taught me about content.";
+const URL = `${SITE}/work/proof-social`;
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -24,7 +24,7 @@ const glance = [
   ["106", "custom images"],
   ["16,131", "impressions and views from my posts"],
   ["262", "LinkedIn clicks on the company brand (4.4% of impressions)"],
-  ["429 → 800", "followers on the company's LinkedIn page while I was posting"],
+  ["429 → 800", "followers on Proof's LinkedIn page while I was posting"],
 ];
 
 const approach = [
@@ -37,7 +37,7 @@ const approach = [
 
 const learned = [
   ["Specific beats clever.", "The posts that earned the most clicks named one concrete student problem. One GitHub post alone drove 35 clicks. Broad takes on AI and careers got reach but few clicks."],
-  ["Real numbers are the strongest content.", "A post sharing the company's actual milestones was its best performer."],
+  ["Real numbers are the strongest content.", "A post sharing Proof's actual milestones was its best performer."],
   ["More volume didn't mean more clicks.", "September had the fewest posts but the most clicks per post: 15.6, against about 5 later."],
   ["A small account needs conversation, not just posts.", "An X account with 10 followers can't build reach by posting alone. Replies and reposts from bigger accounts have to come first."],
   ["Set up tracking before the first post.", "No links carried a tracking tag, so I couldn't tie signups to posts. I now set that up first on every project."],
@@ -70,14 +70,14 @@ export default function CaseStudyPage() {
           author: { "@id": PERSON_ID },
           publisher: { "@id": PERSON_ID },
           about: { "@id": AGENCY_ID },
-          keywords: "LinkedIn, X, content strategy, startups, case study",
+          keywords: "Proof, LinkedIn, X, content strategy, startups, case study",
         }}
       />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Boobesh AG", url: SITE },
           { name: "Gari Tech", url: `${SITE}/gari-tech` },
-          { name: "Hiring platform social media case study", url: URL },
+          { name: "Proof social media case study", url: URL },
         ])}
       />
       <NavBar />
@@ -89,7 +89,7 @@ export default function CaseStudyPage() {
 
             <dl className="mt-8 grid gap-x-6 gap-y-3 rounded-2xl border border-line bg-paper p-6 font-body text-[15px] sm:grid-cols-[8rem_1fr]">
               <dt className="font-semibold text-ink-soft">Client</dt>
-              <dd className="text-ink">A hiring-platform startup (name withheld)</dd>
+              <dd className="text-ink">Proof, a hiring platform for freshers and startups</dd>
               <dt className="font-semibold text-ink-soft">My role</dt>
               <dd className="text-ink">Content strategy, writing and design, run through Gari Tech</dd>
               <dt className="font-semibold text-ink-soft">Channels</dt>
@@ -112,7 +112,7 @@ export default function CaseStudyPage() {
 
             <h2 className="mt-14 font-display text-2xl font-semibold text-ink">The challenge</h2>
             <p className="mt-4 font-body text-[16px] leading-[1.8] text-ink-soft">
-              The founder was writing most of the posts himself, alongside a small team. The company page posted
+              Proof&rsquo;s founder was writing most of the posts himself, alongside a small team. The Proof page posted
               often, but each post reached few people. The X account had about 160 followers, and the community
               brand&rsquo;s X account had 7 posts.
             </p>
@@ -138,7 +138,7 @@ export default function CaseStudyPage() {
                 community brand (27 LinkedIn, 30 X).
               </li>
               <li>
-                Started on the company&rsquo;s LinkedIn page alone. Added both X accounts and the community LinkedIn
+                Started on Proof&rsquo;s LinkedIn page alone. Added both X accounts and the community LinkedIn
                 page in October, then ran all four in parallel.
               </li>
               <li>Logged every post and checked the analytics to see what worked.</li>
@@ -168,18 +168,18 @@ export default function CaseStudyPage() {
               </table>
             </div>
             <ul className="mt-6 list-disc space-y-2 pl-5 font-body text-[16px] leading-[1.7] text-ink-soft">
-              <li><strong className="text-ink">7.7% engagement rate</strong> on the company&rsquo;s LinkedIn posts.</li>
+              <li><strong className="text-ink">7.7% engagement rate</strong> on Proof&rsquo;s LinkedIn posts.</li>
               <li>
                 <strong className="text-ink">The best single post reached 1,489 people.</strong> It was a text-only
                 post about a frustration every fresher shared.
               </li>
               <li>
-                <strong className="text-ink">The company page&rsquo;s best post (612 impressions)</strong> shared the
+                <strong className="text-ink">The Proof page&rsquo;s best post (612 impressions)</strong> shared the
                 platform&rsquo;s real milestones.
               </li>
               <li>Follower counts are for the whole page, so they include growth from the team&rsquo;s own posts too.</li>
               <li>
-                Over the same months the platform grew from about 2,660 accounts to about 3,480. Content was one of
+                Over the same months Proof grew from about 2,660 accounts to about 3,480. Content was one of
                 several channels.
               </li>
             </ul>

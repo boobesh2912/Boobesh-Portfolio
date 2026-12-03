@@ -7,6 +7,7 @@ import AskAI from "@/components/AskAI";
 import ImageSlot from "@/components/ImageSlot";
 import Magnetic from "@/components/Magnetic";
 import Galaxy, { warp } from "@/components/Galaxy";
+import ConfessionButton from "@/components/ConfessionButton";
 import HeroStickers from "@/components/HeroStickers";
 
 const ticker = [
@@ -151,6 +152,7 @@ export default function HeroSection() {
                 ✦ warp
               </button>
               </Magnetic>
+              <ConfessionButton />
             </motion.div>
 
             <motion.div

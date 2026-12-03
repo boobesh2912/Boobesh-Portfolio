@@ -1,13 +1,12 @@
 "use client";
 
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import Link from "next/link";
 import AskAI from "@/components/AskAI";
 import ImageSlot from "@/components/ImageSlot";
 import Magnetic from "@/components/Magnetic";
 import Galaxy, { warp } from "@/components/Galaxy";
-import ConfessionButton from "@/components/ConfessionButton";
 import HeroStickers from "@/components/HeroStickers";
 
 const ticker = [
@@ -27,6 +26,20 @@ export default function HeroSection() {
   const { scrollYProgress } = useScroll();
   const bgY = useTransform(scrollYProgress, [0, 0.3], [0, 60]);
   const bgScale = useTransform(scrollYProgress, [0, 0.3], [1.06, 1.14]);
+
+  // the star field warps by itself the moment someone starts to scroll away from the top
+  useEffect(() => {
+    let last = 0;
+    const onScroll = () => {
+      const now = performance.now();
+      if (window.scrollY > 8 && window.scrollY < 500 && now - last > 4000) {
+        last = now;
+        warp();
+      }
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   // a soft light that follows the pointer across the panel
   const glow = (e: React.MouseEvent<HTMLDivElement>) => {
@@ -144,15 +157,6 @@ export default function HeroSection() {
                 read what I write
               </Link>
               </Magnetic>
-              <Magnetic>
-              <button
-                onClick={warp}
-                className="block rounded-full border border-[#ffd9a8]/50 px-6 py-3.5 font-body text-sm font-semibold text-[#ffd9a8] transition-colors hover:bg-[#ffd9a8] hover:text-[#17140f]"
-              >
-                ✦ warp
-              </button>
-              </Magnetic>
-              <ConfessionButton />
             </motion.div>
 
             <motion.div

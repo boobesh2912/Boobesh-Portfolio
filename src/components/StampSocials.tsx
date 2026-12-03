@@ -2,7 +2,6 @@
 
 import { motion } from "framer-motion";
 import Reveal from "@/components/Reveal";
-import VoiceNote from "@/components/VoiceNote";
 
 /*
   Socials as a sheet of postage stamps. Perforated edges, a postmark, and
@@ -159,7 +158,6 @@ export default function StampSocials() {
             Watch one of my reels on Instagram →
           </a>
         </p>
-        <VoiceNote />
       </div>
     </section>
   );

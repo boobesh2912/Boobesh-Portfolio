@@ -116,7 +116,7 @@ export default function SitesSection() {
                   </p>
                   <p className="mt-2 font-display text-xl font-semibold text-ink">Want your website here too?</p>
                   <p className="mt-1 max-w-xl font-body text-[15px] leading-[1.7] text-ink-soft">
-                    Come to me, tell me what you need, and I will build it. Delivered within 99 hours.
+                    Come to me, tell me what you need, and I will build it. <strong className="font-display text-xl font-bold text-ink">Delivered within 99 hours.</strong>
                   </p>
                 </div>
                 <ContactButton className="shrink-0 rounded-full bg-ink px-7 py-3.5 font-body text-sm font-semibold text-cream transition-transform hover:-translate-y-0.5">

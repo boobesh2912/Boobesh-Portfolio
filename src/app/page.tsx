@@ -12,6 +12,7 @@ import ExperienceSection from "@/components/ExperienceSection";
 import EducationSection from "@/components/EducationSection";
 import ToolkitSection from "@/components/ToolkitSection";
 import SpeakingSection from "@/components/SpeakingSection";
+import RealMeSection from "@/components/RealMeSection";
 import AwardSection from "@/components/AwardSection";
 import BlogTeaserSection from "@/components/BlogTeaserSection";
 import StampSocials from "@/components/StampSocials";
@@ -49,6 +50,7 @@ export default function Home() {
         <SpeakingSection />
         <TapeDivider items={["a shiny thing on a shelf", "young entrepreneur of the year", "i forgot to smile"]} tone="sage" tilt={1.6} reverse />
         <AwardSection />
+        <RealMeSection />
         <BlogTeaserSection />
         <StampSocials />
         <FaqList items={homeFaq} heading="Questions people ask about Boobesh AG" />

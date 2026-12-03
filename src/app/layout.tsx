@@ -222,6 +222,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+        {/* the two biggest images on the home page start downloading with the HTML */}
+        <link rel="preload" as="image" href="/shots/hero-bg.webp" type="image/webp" fetchPriority="high" />
+        <link rel="preload" as="image" href="/shots/boobesh.webp" type="image/webp" media="(min-width: 1024px)" />
       </head>
       <body className="min-h-full flex flex-col bg-cream text-ink font-body">
         {/* Google tag. next/script loads it once per page, after hydration. */}

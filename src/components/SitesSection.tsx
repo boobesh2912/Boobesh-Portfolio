@@ -1,4 +1,5 @@
 import Reveal from "@/components/Reveal";
+import ContactButton from "@/components/ContactButton";
 import { getSites } from "@/lib/collections";
 
 /*
@@ -106,6 +107,23 @@ export default function SitesSection() {
                 </a>
               </Reveal>
             ))}
+
+            <Reveal className="sm:col-span-2 lg:col-span-3">
+              <div className="flex flex-col items-start gap-5 rounded-2xl border-2 border-dashed border-coral/60 bg-coral/5 p-8 sm:flex-row sm:items-center sm:justify-between">
+                <div>
+                  <p className="font-display text-3xl font-semibold text-ink">
+                    <span className="text-coral-deep">+ more</span> on the way
+                  </p>
+                  <p className="mt-2 font-display text-xl font-semibold text-ink">Want your website here too?</p>
+                  <p className="mt-1 max-w-xl font-body text-[15px] leading-[1.7] text-ink-soft">
+                    Come to me, tell me what you need, and I will build it. Delivered within 99 hours.
+                  </p>
+                </div>
+                <ContactButton className="shrink-0 rounded-full bg-ink px-7 py-3.5 font-body text-sm font-semibold text-cream transition-transform hover:-translate-y-0.5">
+                  get your website
+                </ContactButton>
+              </div>
+            </Reveal>
           </div>
         )}
       </div>

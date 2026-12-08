@@ -16,7 +16,7 @@ export default function PersonalDoor() {
   const router = useRouter();
   const pathname = usePathname();
 
-  if (pathname?.startsWith("/personal") || pathname?.startsWith("/admin")) {
+  if (pathname?.startsWith("/personal") || pathname?.startsWith("/admin") || pathname?.startsWith("/internship")) {
     return null;
   }
 

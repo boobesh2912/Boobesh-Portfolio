@@ -28,6 +28,32 @@ const gets = [
   "7 days in a WhatsApp group: you apply, I give feedback",
 ];
 
+const modules = [
+  { mins: 15, title: "How internships actually get filled", body: "What a hiring manager sees in the first 10 seconds, and why most applications are never opened." },
+  { mins: 20, title: "Fix your resume live", body: "Put the useful part first, cut the filler, and turn \u201cskilled in\u2026\u201d into proof." },
+  { mins: 25, title: "The message framework: hook, proof, ask", body: "One specific line about them, one small thing you have done, one easy ask. We write real messages and emails together." },
+  { mins: 20, title: "Where to find openings, and which companies to aim at", body: "Startups, agencies, product companies and MNCs: how each one hires interns, and how to reach the person who decides." },
+  { mins: 10, title: "Spot internship scams and fake certificates", body: "The red flags, what a real internship offers and what to do if you are asked to pay." },
+  { mins: 10, title: "Follow up and track", body: "When to follow up, what to say, and how to use the application tracker so nothing slips." },
+  { mins: 20, title: "Questions and live fixes", body: "Bring your resume or a message. We fix some of them on screen." },
+];
+
+const testimonials = [
+  {
+    name: "R. Deepashri",
+    text: "I had an amazing experience with the Garitech Internship program. I'm grateful for the support and guidance I received throughout the program. Highly recommend to anyone looking to gain practical experience and kickstart their career!",
+  },
+  {
+    name: "Tanushree B",
+    text: "This 15-days internship was a complete guide for anyone eager to learn no-code/low-code development. I started with 0% knowledge in this domain, but by the end, I was able to confidently build a full-fledged website using WordPress and understand the basics of SEO. Huge thanks to the GARI TECH team for providing such a valuable learning opportunity. You truly lived up to your motto, \u201cLet\u2019s grow together.\u201d",
+  },
+  {
+    name: "Swetha S",
+    text: "I did a 15-day internship at Gari Tech and learned WordPress in a simple and easy way. The sessions were clear and practical, and I finally understood how to make a website on my own without using those codes. I used to feel confused sometimes when using code, but now I feel confident to try real projects. Thank you to the team for such a nice experience.",
+  },
+  { name: "Kevin G P", text: "Excellent and detailed explanation." },
+];
+
 const faq = [
   { q: "I have no experience. Can I join?", a: "Yes. We start with what you have." },
   ...(RECORDED_ANSWER ? [{ q: "Is it recorded?", a: RECORDED_ANSWER }] : []),
@@ -204,6 +230,15 @@ export default function InternshipPage() {
                 </a>
               </div>
             </div>
+            {/* eslint-disable-next-line @next/next/no-img-element -- static file in /public */}
+            <img
+              src="/internship/linkedin-profile-boobesh.webp"
+              alt="Boobesh AG's LinkedIn profile: Content Marketer and founder of Gari Tech, with 5,438 followers and 500+ connections"
+              width={1000}
+              height={808}
+              loading="lazy"
+              className="mt-6 w-full rounded-2xl border border-line shadow-[0_10px_30px_rgba(23,20,15,0.12)]"
+            />
             <h2 className="mt-8 font-display text-3xl font-semibold leading-tight text-ink sm:text-4xl">
               I&rsquo;ve been on both sides of that inbox.
             </h2>
@@ -226,6 +261,39 @@ export default function InternshipPage() {
           </div>
         </section>
 
+        {/* curriculum */}
+        <section className="px-4 pb-14 sm:px-8">
+          <div className="mx-auto max-w-3xl">
+            <h2 className="font-display text-3xl font-semibold leading-tight text-ink sm:text-4xl">
+              What we cover in the 2 hours
+            </h2>
+            <p className="mt-3 font-body text-[17px] leading-[1.7] text-ink-soft">
+              Five steps get an intern from silence to shortlisted. We build every one of them live.
+            </p>
+            <ol className="mt-5 flex flex-wrap gap-2 font-body text-[13px] font-bold text-ink">
+              {["Pick targets", "Fix the resume", "Send a specific message", "Follow up", "Track and repeat"].map((s, i) => (
+                <li key={s} className="rounded-full border border-line bg-paper px-3 py-1.5">
+                  <span className="mr-1.5 text-coral-deep">{i + 1}</span>
+                  {s}
+                </li>
+              ))}
+            </ol>
+            <ol className="mt-8 space-y-3">
+              {modules.map((m) => (
+                <li key={m.title} className="rounded-2xl border border-line bg-paper p-5">
+                  <div className="flex items-start justify-between gap-3">
+                    <h3 className="font-display text-lg font-semibold leading-snug text-ink">{m.title}</h3>
+                    <span className="shrink-0 rounded-full bg-butter px-2.5 py-1 font-body text-[11px] font-bold text-[#241a05]">
+                      {m.mins} min
+                    </span>
+                  </div>
+                  <p className="mt-1.5 font-body text-[15px] leading-[1.7] text-ink-soft">{m.body}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
         {/* what you get */}
         <section className="px-4 py-14 sm:px-8">
           <div className="mx-auto max-w-3xl">
@@ -245,6 +313,26 @@ export default function InternshipPage() {
             </ol>
             <div className="mt-8">
               <Cta className="w-full sm:w-auto">Book my seat for ₹{BATCH.price}</Cta>
+            </div>
+          </div>
+        </section>
+
+        {/* testimonials: real words from people who said they can be posted with their name */}
+        <section className="border-y border-line bg-cream-deep/50 px-4 py-14 sm:px-8">
+          <div className="mx-auto max-w-3xl">
+            <h2 className="font-display text-3xl font-semibold leading-tight text-ink sm:text-4xl">
+              What people said after learning with me
+            </h2>
+            <p className="mt-2 font-body text-sm text-ink-soft">
+              From the Gari Tech 15-day WordPress internship, June 2025. Shared with the writers&rsquo; permission, with their names.
+            </p>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2">
+              {testimonials.map((t) => (
+                <figure key={t.name} className="flex flex-col rounded-2xl border-2 border-ink bg-paper p-5 shadow-[4px_4px_0_var(--ink)]">
+                  <blockquote className="flex-1 font-body text-[15px] leading-[1.75] text-ink">&ldquo;{t.text}&rdquo;</blockquote>
+                  <figcaption className="mt-4 border-t border-line pt-3 font-body text-sm font-semibold text-ink">{t.name}</figcaption>
+                </figure>
+              ))}
             </div>
           </div>
         </section>

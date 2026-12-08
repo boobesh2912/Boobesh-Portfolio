@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import JsonLd, { faqSchema } from "@/components/JsonLd";
 import { PERSON_ID, SITE } from "@/content/entity";
-import { BATCH, FORM_LINK, INTERNSHIPS, RECORDED_ANSWER } from "@/content/internship";
+import { BATCH, RAZORPAY_PAGE_LINK, INTERNSHIPS, RECORDED_ANSWER } from "@/content/internship";
 import StickyCta from "./StickyCta";
 
 const TITLE = "Get Noticed for Internships: Live Batch, 18 Dec 2026";
@@ -31,19 +31,20 @@ const faq = [
   { q: "I have no experience. Can I join?", a: "Yes. We start with what you have." },
   ...(RECORDED_ANSWER ? [{ q: "Is it recorded?", a: RECORDED_ANSWER }] : []),
   { q: "Is an internship guaranteed?", a: "No." },
-  { q: "How do I pay?", a: "UPI, through the booking form." },
+  { q: "Who gets the free kit?", a: `The first ${BATCH.bonusSeats} people who pay. It arrives by ${BATCH.bonusBy}.` },
+  { q: "How do I pay?", a: "Pay by UPI or card through Razorpay. The payment page shows Gari Tech as the seller." },
   {
     q: "What if it gets cancelled?",
     a: `If fewer than ${BATCH.minBookings} people book by ${BATCH.cancelDeadline}, I cancel and refund in full.`,
   },
-  { q: "When do I get access?", a: "After I verify your payment, within 24 hours." },
+  { q: "When do I get access?", a: "You'll get the WhatsApp group link within 24 hours of payment." },
 ];
 
 function Cta({ children, id, className = "" }: { children: React.ReactNode; id?: string; className?: string }) {
   return (
     <a
       id={id}
-      href={FORM_LINK}
+      href={RAZORPAY_PAGE_LINK}
       target="_blank"
       rel="noopener noreferrer"
       className={`inline-block rounded-full bg-coral-deep px-8 py-4 text-center font-body text-base font-bold text-[#fff8ec] shadow-[0_6px_0_rgba(23,20,15,0.25)] transition-transform hover:-translate-y-0.5 active:translate-y-0.5 ${className}`}
@@ -104,7 +105,24 @@ export default function InternshipPage() {
               <p className="mt-3 font-body text-sm font-semibold text-ink-soft">
                 Only {BATCH.seats} seats. Online. {BATCH.time}.
               </p>
+              <p className="mt-1 font-body text-[13px] text-ink-soft">
+                Pay by UPI or card through Razorpay. First {BATCH.bonusSeats} also get a free Portfolio Website Kit.
+              </p>
             </div>
+
+            <dl className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
+              {[
+                ["Date", "18 Dec 2026"],
+                ["Time", BATCH.time],
+                ["Where", "Online, live"],
+                ["Seats", `Only ${BATCH.seats}`],
+              ].map(([k, v]) => (
+                <div key={k} className="rounded-2xl border border-line bg-paper/80 px-4 py-3">
+                  <dt className="font-body text-[11px] font-bold uppercase tracking-[0.18em] text-ink-soft">{k}</dt>
+                  <dd className="mt-0.5 font-display text-lg font-semibold text-ink">{v}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
         </section>
 
@@ -120,6 +138,10 @@ export default function InternshipPage() {
                 Nothing. So you send 20 more of the same.
               </p>
               <p className="font-semibold text-ink">More applications won&rsquo;t fix a message nobody wants to open.</p>
+              <p>
+                Apply the same way next week and you will get the same silence. The only thing that changes is how
+                many weeks you spent on it.
+              </p>
             </div>
           </div>
         </section>
@@ -172,6 +194,32 @@ export default function InternshipPage() {
           </div>
         </section>
 
+        {/* bonus */}
+        <section className="px-4 pb-14 sm:px-8">
+          <div className="relative mx-auto max-w-3xl rounded-3xl border-2 border-dashed border-coral-deep bg-coral/10 p-7 sm:p-9">
+            <span className="absolute -top-3 left-6 rotate-[-2deg] rounded-md bg-butter px-3 py-1 font-hand text-xl font-semibold text-[#241a05]">
+              bonus
+            </span>
+            <h2 className="font-display text-3xl font-semibold leading-tight text-ink sm:text-4xl">
+              First {BATCH.bonusSeats} get a free Portfolio Website Kit.
+            </h2>
+            <p className="mt-3 font-body text-[17px] leading-[1.7] text-ink-soft">
+              A resume says you can do it. A portfolio shows it.
+            </p>
+            <ul className="mt-5 space-y-2.5 font-body text-[16px] leading-[1.6] text-ink">
+              <li className="flex gap-3"><span aria-hidden className="mt-2 h-2 w-2 shrink-0 rounded-full bg-coral-deep" />Ready-to-edit portfolio website template</li>
+              <li className="flex gap-3"><span aria-hidden className="mt-2 h-2 w-2 shrink-0 rounded-full bg-coral-deep" />AI prompts to make it yours</li>
+              <li className="flex gap-3"><span aria-hidden className="mt-2 h-2 w-2 shrink-0 rounded-full bg-coral-deep" />Step-by-step guide to put it online for free</li>
+            </ul>
+            <p className="mt-5 font-body text-[13px] font-semibold text-ink-soft">
+              For the first {BATCH.bonusSeats} successful payments. Sent after the live session, by {BATCH.bonusBy}.
+            </p>
+            <div className="mt-6">
+              <Cta className="w-full sm:w-auto">Book my seat for ₹{BATCH.price}</Cta>
+            </div>
+          </div>
+        </section>
+
         {/* who it's for */}
         <section className="px-4 pb-14 sm:px-8">
           <div className="mx-auto grid max-w-3xl gap-4 sm:grid-cols-2">
@@ -187,6 +235,31 @@ export default function InternshipPage() {
                 You want someone to apply for you, or a guaranteed offer.
               </p>
             </div>
+          </div>
+        </section>
+
+        {/* what happens next */}
+        <section className="px-4 pb-14 sm:px-8">
+          <div className="mx-auto max-w-3xl">
+            <h2 className="font-display text-3xl font-semibold leading-tight text-ink sm:text-4xl">
+              What happens after you pay
+            </h2>
+            <ol className="mt-6 grid gap-4 sm:grid-cols-3">
+              {[
+                ["Pay in a minute", "UPI or card through Razorpay. The payment page shows Gari Tech as the seller."],
+                ["Join the group", "You'll get the WhatsApp group link within 24 hours of payment."],
+                [`Be live on ${BATCH.date}`, `${BATCH.time}, online, 2 hours. Then 7 days of feedback while you apply.`],
+              ].map(([t, d], i) => (
+                <li key={t} className="rounded-2xl border border-line bg-paper p-5">
+                  <span className="font-display text-2xl font-semibold text-coral-deep">{i + 1}</span>
+                  <h3 className="mt-1 font-display text-lg font-semibold text-ink">{t}</h3>
+                  <p className="mt-1 font-body text-[15px] leading-relaxed text-ink-soft">{d}</p>
+                </li>
+              ))}
+            </ol>
+            <p className="mt-4 font-body text-sm text-ink-soft">
+              If fewer than {BATCH.minBookings} people book by {BATCH.cancelDeadline}, I cancel and refund in full.
+            </p>
           </div>
         </section>
 
@@ -211,8 +284,11 @@ export default function InternshipPage() {
               I&rsquo;m running this live once, on 18 December. I&rsquo;m not repeating it. {BATCH.seats} seats. When
               they&rsquo;re gone, booking closes.
             </p>
+            <p className="mx-auto mt-3 max-w-md font-body text-[15px] font-semibold text-butter">
+              The free Portfolio Website Kit goes to the first {BATCH.bonusSeats} who pay.
+            </p>
             <div className="mt-8">
-              <Cta className="w-full sm:w-auto">Take my seat for ₹{BATCH.price}</Cta>
+              <Cta className="w-full !bg-[#ff9470] !text-[#17140f] sm:w-auto">Take my seat for ₹{BATCH.price}</Cta>
             </div>
           </div>
         </section>
@@ -240,7 +316,7 @@ export default function InternshipPage() {
         </section>
       </main>
 
-      <StickyCta href={FORM_LINK} price={BATCH.price} />
+      <StickyCta href={RAZORPAY_PAGE_LINK} price={BATCH.price} />
     </>
   );
 }

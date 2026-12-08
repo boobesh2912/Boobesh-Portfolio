@@ -4,6 +4,7 @@ import JsonLd, { faqSchema } from "@/components/JsonLd";
 import { PERSON_ID, SITE } from "@/content/entity";
 import { BATCH, RAZORPAY_PAGE_LINK, INTERNSHIPS, RECORDED_ANSWER } from "@/content/internship";
 import StickyCta from "./StickyCta";
+import KitMock from "./KitMock";
 
 const TITLE = "Get Noticed for Internships: Live Batch, 18 Dec 2026";
 const DESCRIPTION =
@@ -47,7 +48,7 @@ function Cta({ children, id, className = "" }: { children: React.ReactNode; id?:
       href={RAZORPAY_PAGE_LINK}
       target="_blank"
       rel="noopener noreferrer"
-      className={`inline-block rounded-full bg-coral-deep px-8 py-4 text-center font-body text-base font-bold text-[#fff8ec] shadow-[0_6px_0_rgba(23,20,15,0.25)] transition-transform hover:-translate-y-0.5 active:translate-y-0.5 ${className}`}
+      className={`inline-block rounded-full bg-coral-deep px-8 py-4 text-center font-body text-base font-bold text-[#fff8ec] cta-glow ${className}`}
     >
       {children}
     </a>
@@ -89,6 +90,7 @@ export default function InternshipPage() {
         <section className="bg-aurora px-4 pb-16 pt-10 sm:px-8 sm:pt-16">
           <div className="mx-auto max-w-3xl">
             <p className="inline-block rounded-full border border-coral-deep/40 bg-coral/10 px-4 py-1.5 font-body text-[11px] font-bold uppercase tracking-[0.18em] text-coral-deep">
+              <span aria-hidden className="mr-2 inline-block h-2 w-2 animate-pulse rounded-full bg-[#c4242b] motion-reduce:animate-none" />
               One live batch. {BATCH.date}. No repeat.
             </p>
             <h1 className="mt-5 font-display text-[2.6rem] font-semibold leading-[1.05] text-ink sm:text-6xl">
@@ -146,10 +148,63 @@ export default function InternshipPage() {
           </div>
         </section>
 
+        {/* before / after: an example, labelled as one */}
+        <section className="px-4 pb-14 sm:px-8">
+          <div className="mx-auto max-w-3xl">
+            <h2 className="font-display text-3xl font-semibold leading-tight text-ink sm:text-4xl">
+              Same person. Two messages.
+            </h2>
+            <p className="mt-2 font-body text-sm text-ink-soft">An example of the kind of fix we work on. Not a real client.</p>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2">
+              <div className="rounded-2xl border border-coral/50 bg-coral/10 p-5">
+                <p className="font-body text-[11px] font-bold uppercase tracking-[0.18em] text-coral-deep">Gets ignored</p>
+                <p className="mt-3 font-body text-[15px] leading-[1.7] text-ink">
+                  Dear Sir/Madam,
+                  <br />
+                  I am interested in the internship. Please find my resume attached. I am hardworking and a quick learner.
+                </p>
+              </div>
+              <div className="rounded-2xl border-2 border-ink bg-paper p-5 shadow-[4px_4px_0_var(--ink)]">
+                <p className="font-body text-[11px] font-bold uppercase tracking-[0.18em] text-sage-deep">Gets opened</p>
+                <p className="mt-3 font-body text-[15px] leading-[1.7] text-ink">
+                  Hi [Name], I read your post about [one specific thing]. I built [one small project] for a similar
+                  problem. Can I send you a 2-minute summary?
+                </p>
+              </div>
+            </div>
+            <p className="mt-4 font-body text-[15px] leading-[1.7] text-ink-soft">
+              The difference is not talent. It is one specific line, written for one person.
+            </p>
+          </div>
+        </section>
+
         {/* why me */}
         <section className="border-y border-line bg-cream-deep/50 px-4 py-14 sm:px-8">
           <div className="mx-auto max-w-3xl">
-            <h2 className="font-display text-3xl font-semibold leading-tight text-ink sm:text-4xl">
+            <div className="flex items-center gap-4">
+              {/* eslint-disable-next-line @next/next/no-img-element -- static file in /public */}
+              <img
+                src="/shots/boobesh.webp"
+                alt="Boobesh AG, who runs the workshop"
+                width={560}
+                height={660}
+                loading="lazy"
+                className="h-24 w-24 shrink-0 rotate-[-3deg] rounded-2xl border-2 border-ink object-cover object-top shadow-[4px_4px_0_var(--ink)] sm:h-32 sm:w-32"
+              />
+              <div>
+                <p className="font-body text-[11px] font-bold uppercase tracking-[0.2em] text-coral-deep">your trainer</p>
+                <p className="font-display text-xl font-semibold text-ink">Boobesh AG</p>
+                <a
+                  href="https://www.linkedin.com/in/boobesh2912"
+                  target="_blank"
+                  rel="me noopener"
+                  className="font-body text-sm font-semibold text-coral-deep underline"
+                >
+                  See my work on LinkedIn
+                </a>
+              </div>
+            </div>
+            <h2 className="mt-8 font-display text-3xl font-semibold leading-tight text-ink sm:text-4xl">
               I&rsquo;ve been on both sides of that inbox.
             </h2>
             <ul className="mt-6 space-y-3 font-body text-[17px] leading-[1.7] text-ink">
@@ -200,7 +255,8 @@ export default function InternshipPage() {
             <span className="absolute -top-3 left-6 rotate-[-2deg] rounded-md bg-butter px-3 py-1 font-hand text-xl font-semibold text-[#241a05]">
               bonus
             </span>
-            <h2 className="font-display text-3xl font-semibold leading-tight text-ink sm:text-4xl">
+            <KitMock />
+            <h2 className="mt-6 font-display text-3xl font-semibold leading-tight text-ink sm:text-4xl">
               First {BATCH.bonusSeats} get a free Portfolio Website Kit.
             </h2>
             <p className="mt-3 font-body text-[17px] leading-[1.7] text-ink-soft">

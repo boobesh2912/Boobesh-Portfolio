@@ -27,7 +27,7 @@ export default function StickyCta({ href, price }: { href: string; price: number
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        className="block rounded-full bg-coral-deep py-3.5 text-center font-body text-[15px] font-bold text-[#fff8ec]"
+        className="cta-glow block rounded-full bg-coral-deep py-3.5 text-center font-body text-[15px] font-bold text-[#fff8ec]"
       >
         Book my seat for ₹{price}
       </a>

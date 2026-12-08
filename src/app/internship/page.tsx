@@ -40,16 +40,12 @@ const modules = [
 
 const testimonials = [
   {
-    name: "R. Deepashri",
-    text: "I had an amazing experience with the Garitech Internship program. I'm grateful for the support and guidance I received throughout the program. Highly recommend to anyone looking to gain practical experience and kickstart their career!",
-  },
-  {
     name: "Tanushree B",
-    text: "This 15-days internship was a complete guide for anyone eager to learn no-code/low-code development. I started with 0% knowledge in this domain, but by the end, I was able to confidently build a full-fledged website using WordPress and understand the basics of SEO. Huge thanks to the GARI TECH team for providing such a valuable learning opportunity. You truly lived up to your motto, \u201cLet\u2019s grow together.\u201d",
+    text: "I started with 0% knowledge in this domain, but by the end, I was able to confidently build a full-fledged website using WordPress and understand the basics of SEO. Huge thanks to the GARI TECH team for providing such a valuable learning opportunity. You truly lived up to your motto, \u201cLet\u2019s grow together.\u201d",
   },
   {
     name: "Swetha S",
-    text: "I did a 15-day internship at Gari Tech and learned WordPress in a simple and easy way. The sessions were clear and practical, and I finally understood how to make a website on my own without using those codes. I used to feel confused sometimes when using code, but now I feel confident to try real projects. Thank you to the team for such a nice experience.",
+    text: "The sessions were clear and practical, and I finally understood how to make a website on my own without using those codes. I used to feel confused sometimes when using code, but now I feel confident to try real projects. Thank you to the team for such a nice experience.",
   },
   { name: "Kevin G P", text: "Excellent and detailed explanation." },
 ];
@@ -58,10 +54,14 @@ const faq = [
   { q: "I have no experience. Can I join?", a: "Yes. We start with what you have." },
   ...(RECORDED_ANSWER ? [{ q: "Is it recorded?", a: RECORDED_ANSWER }] : []),
   { q: "Is an internship guaranteed?", a: "No." },
+  {
+    q: "Can I get a refund or transfer my seat?",
+    a: `No. Once payment is done, it is not refundable and not transferable. The one exception is if I cancel the workshop: if fewer than ${BATCH.minBookings} people book by ${BATCH.cancelDeadline}, I cancel and refund in full.`,
+  },
   { q: "Who gets the free kit?", a: `The first ${BATCH.bonusSeats} people who pay. It arrives by ${BATCH.bonusBy}.` },
   { q: "How do I pay?", a: "Pay by UPI or card through Razorpay. The payment page shows Gari Tech as the seller." },
   {
-    q: "What if it gets cancelled?",
+    q: "What if you cancel the workshop?",
     a: `If fewer than ${BATCH.minBookings} people book by ${BATCH.cancelDeadline}, I cancel and refund in full.`,
   },
   { q: "When do I get access?", a: "You'll get the WhatsApp group link within 24 hours of payment." },
@@ -135,6 +135,9 @@ export default function InternshipPage() {
               </p>
               <p className="mt-1 font-body text-[13px] text-ink-soft">
                 Pay by UPI or card through Razorpay. First {BATCH.bonusSeats} also get a free Portfolio Website Kit.
+              </p>
+              <p className="mt-1 font-body text-[12px] text-ink-soft">
+                Once paid, seats are non-refundable and non-transferable.
               </p>
             </div>
 
@@ -321,15 +324,20 @@ export default function InternshipPage() {
         <section className="border-y border-line bg-cream-deep/50 px-4 py-14 sm:px-8">
           <div className="mx-auto max-w-3xl">
             <h2 className="font-display text-3xl font-semibold leading-tight text-ink sm:text-4xl">
-              What people said after learning with me
+              People I&rsquo;ve taught say it best
             </h2>
-            <p className="mt-2 font-body text-sm text-ink-soft">
-              From the Gari Tech 15-day WordPress internship, June 2025. Shared with the writers&rsquo; permission, with their names.
+            <p className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 font-body text-[15px] text-ink-soft">
+              <span aria-label="5 out of 5 stars" className="text-xl tracking-widest text-butter">★★★★★</span>
+              <span>
+                <strong className="text-ink">4.8 out of 5</strong> from 13 attendees of my LinkedIn webinar, January 2026
+              </span>
             </p>
+            <p className="mt-1 font-body text-sm text-ink-soft">The notes below are shared with the writers&rsquo; permission, with their names.</p>
             <div className="mt-6 grid gap-4 sm:grid-cols-2">
               {testimonials.map((t) => (
                 <figure key={t.name} className="flex flex-col rounded-2xl border-2 border-ink bg-paper p-5 shadow-[4px_4px_0_var(--ink)]">
-                  <blockquote className="flex-1 font-body text-[15px] leading-[1.75] text-ink">&ldquo;{t.text}&rdquo;</blockquote>
+                  <p aria-label="Rated Excellent, 5 out of 5 stars" className="text-lg tracking-widest text-butter">★★★★★</p>
+                  <blockquote className="mt-2 flex-1 font-body text-[15px] leading-[1.75] text-ink">&ldquo;{t.text}&rdquo;</blockquote>
                   <figcaption className="mt-4 border-t border-line pt-3 font-body text-sm font-semibold text-ink">{t.name}</figcaption>
                 </figure>
               ))}
@@ -402,7 +410,8 @@ export default function InternshipPage() {
               ))}
             </ol>
             <p className="mt-4 font-body text-sm text-ink-soft">
-              If fewer than {BATCH.minBookings} people book by {BATCH.cancelDeadline}, I cancel and refund in full.
+              Once payment is done, it is not refundable or transferable. The one exception: if fewer than{" "}
+              {BATCH.minBookings} people book by {BATCH.cancelDeadline}, I cancel and refund in full.
             </p>
           </div>
         </section>

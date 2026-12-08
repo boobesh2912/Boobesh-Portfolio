@@ -56,13 +56,13 @@ const faq = [
   { q: "Is an internship guaranteed?", a: "No." },
   {
     q: "Can I get a refund or transfer my seat?",
-    a: `No. Once payment is done, it is not refundable and not transferable. The one exception is if I cancel the workshop: if fewer than ${BATCH.minBookings} people book by ${BATCH.cancelDeadline}, I cancel and refund in full.`,
+    a: "No. Once payment is done, it is not refundable and not transferable. You get a full refund only if I cancel the workshop.",
   },
   { q: "Who gets the free kit?", a: `The first ${BATCH.bonusSeats} people who pay. It arrives by ${BATCH.bonusBy}.` },
   { q: "How do I pay?", a: "Pay by UPI or card through Razorpay. The payment page shows Gari Tech as the seller." },
   {
     q: "What if you cancel the workshop?",
-    a: `If fewer than ${BATCH.minBookings} people book by ${BATCH.cancelDeadline}, I cancel and refund in full.`,
+    a: "Then you get a full refund.",
   },
   { q: "When do I get access?", a: "You'll get the WhatsApp group link within 24 hours of payment." },
 ];
@@ -264,6 +264,31 @@ export default function InternshipPage() {
           </div>
         </section>
 
+        {/* testimonials: real words from people who said they can be posted with their name */}
+        <section className="border-y border-line bg-cream-deep/50 px-4 py-14 sm:px-8">
+          <div className="mx-auto max-w-3xl">
+            <h2 className="font-display text-3xl font-semibold leading-tight text-ink sm:text-4xl">
+              People I&rsquo;ve taught say it best
+            </h2>
+            <p className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 font-body text-[15px] text-ink-soft">
+              <span aria-label="5 out of 5 stars" className="text-xl tracking-widest text-butter">★★★★★</span>
+              <span>
+                <strong className="text-ink">4.8 out of 5</strong> from 13 attendees of my LinkedIn webinar, January 2026
+              </span>
+            </p>
+            <p className="mt-1 font-body text-sm text-ink-soft">The notes below are shared with the writers&rsquo; permission, with their names.</p>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2">
+              {testimonials.map((t) => (
+                <figure key={t.name} className="flex flex-col rounded-2xl border-2 border-ink bg-paper p-5 shadow-[4px_4px_0_var(--ink)]">
+                  <p aria-label="Rated Excellent, 5 out of 5 stars" className="text-lg tracking-widest text-butter">★★★★★</p>
+                  <blockquote className="mt-2 flex-1 font-body text-[15px] leading-[1.75] text-ink">&ldquo;{t.text}&rdquo;</blockquote>
+                  <figcaption className="mt-4 border-t border-line pt-3 font-body text-sm font-semibold text-ink">{t.name}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* curriculum */}
         <section className="px-4 pb-14 sm:px-8">
           <div className="mx-auto max-w-3xl">
@@ -320,31 +345,6 @@ export default function InternshipPage() {
           </div>
         </section>
 
-        {/* testimonials: real words from people who said they can be posted with their name */}
-        <section className="border-y border-line bg-cream-deep/50 px-4 py-14 sm:px-8">
-          <div className="mx-auto max-w-3xl">
-            <h2 className="font-display text-3xl font-semibold leading-tight text-ink sm:text-4xl">
-              People I&rsquo;ve taught say it best
-            </h2>
-            <p className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 font-body text-[15px] text-ink-soft">
-              <span aria-label="5 out of 5 stars" className="text-xl tracking-widest text-butter">★★★★★</span>
-              <span>
-                <strong className="text-ink">4.8 out of 5</strong> from 13 attendees of my LinkedIn webinar, January 2026
-              </span>
-            </p>
-            <p className="mt-1 font-body text-sm text-ink-soft">The notes below are shared with the writers&rsquo; permission, with their names.</p>
-            <div className="mt-6 grid gap-4 sm:grid-cols-2">
-              {testimonials.map((t) => (
-                <figure key={t.name} className="flex flex-col rounded-2xl border-2 border-ink bg-paper p-5 shadow-[4px_4px_0_var(--ink)]">
-                  <p aria-label="Rated Excellent, 5 out of 5 stars" className="text-lg tracking-widest text-butter">★★★★★</p>
-                  <blockquote className="mt-2 flex-1 font-body text-[15px] leading-[1.75] text-ink">&ldquo;{t.text}&rdquo;</blockquote>
-                  <figcaption className="mt-4 border-t border-line pt-3 font-body text-sm font-semibold text-ink">{t.name}</figcaption>
-                </figure>
-              ))}
-            </div>
-          </div>
-        </section>
-
         {/* bonus */}
         <section className="px-4 pb-14 sm:px-8">
           <div className="relative mx-auto max-w-3xl rounded-3xl border-2 border-dashed border-coral-deep bg-coral/10 p-7 sm:p-9">
@@ -390,6 +390,17 @@ export default function InternshipPage() {
           </div>
         </section>
 
+        {/* honest line */}
+        <section className="px-4 pb-14 sm:px-8">
+          <div className="mx-auto max-w-3xl rounded-3xl border-2 border-ink bg-butter p-7 text-[#241a05] shadow-[6px_6px_0_var(--ink)]">
+            <p className="font-hand text-3xl">the honest line</p>
+            <p className="mt-2 font-display text-xl font-semibold leading-snug sm:text-2xl">
+              I won&rsquo;t promise you an internship. Nobody honestly can. I promise you a sharper resume, better
+              messages and real feedback while you apply.
+            </p>
+          </div>
+        </section>
+
         {/* what happens next */}
         <section className="px-4 pb-14 sm:px-8">
           <div className="mx-auto max-w-3xl">
@@ -410,19 +421,7 @@ export default function InternshipPage() {
               ))}
             </ol>
             <p className="mt-4 font-body text-sm text-ink-soft">
-              Once payment is done, it is not refundable or transferable. The one exception: if fewer than{" "}
-              {BATCH.minBookings} people book by {BATCH.cancelDeadline}, I cancel and refund in full.
-            </p>
-          </div>
-        </section>
-
-        {/* honest line */}
-        <section className="px-4 pb-14 sm:px-8">
-          <div className="mx-auto max-w-3xl rounded-3xl border-2 border-ink bg-butter p-7 text-[#241a05] shadow-[6px_6px_0_var(--ink)]">
-            <p className="font-hand text-3xl">the honest line</p>
-            <p className="mt-2 font-display text-xl font-semibold leading-snug sm:text-2xl">
-              I won&rsquo;t promise you an internship. Nobody honestly can. I promise you a sharper resume, better
-              messages and real feedback while you apply.
+              Once payment is done, it is not refundable or transferable. You get a full refund only if I cancel the workshop.
             </p>
           </div>
         </section>

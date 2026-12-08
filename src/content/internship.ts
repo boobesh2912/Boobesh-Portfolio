@@ -17,10 +17,8 @@ export const BATCH = {
   time: "6:00 PM IST",
   seats: 25,
   price: 299,
-  minBookings: 10,
   bonusSeats: 10,
   bonusBy: "20 December",
-  cancelDeadline: "13 December",
   startISO: "2026-12-18T18:00:00+05:30",
   endISO: "2026-12-18T20:00:00+05:30",
 };

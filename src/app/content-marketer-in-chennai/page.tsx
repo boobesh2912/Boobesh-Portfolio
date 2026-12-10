@@ -196,6 +196,16 @@ export default function ContentMarketerChennaiPage() {
                   What content marketing is
                 </Link>
               </li>
+              <li>
+                <Link href="/blog/content-strategist-in-chennai-what-i-do" className="text-coral-deep underline">
+                  Content strategist in Chennai: what I actually do
+                </Link>
+              </li>
+              <li>
+                <Link href="/blog/content-strategy-chennai-what-i-fix-first" className="text-coral-deep underline">
+                  Content strategy in Chennai: what I fix first
+                </Link>
+              </li>
             </ul>
             <p className="mt-8 font-body text-[15px] text-ink-soft">
               More about me on the <Link href="/about" className="text-coral-deep underline">About page</Link>, or

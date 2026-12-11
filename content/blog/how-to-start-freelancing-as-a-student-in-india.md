@@ -1,15 +1,26 @@
 ---
 title: "How to start freelancing as a student in India"
 excerpt: "I started freelancing in my first year of college in Chennai. Here is how I got my first client with zero portfolio, what I charged, and the client I should have said no to."
-seoTitle: "Freelancing as a Student: Get Your First Client"
-seoDescription: "Want to freelance in college? How I got my first client with no portfolio, what I charged, what I got wrong and a simple plan for your first 30 days."
+seoTitle: "How to Do Freelancing as a Student in India"
+seoDescription: "How to do freelancing as a student in India: pick one skill, get a first client with no portfolio, price your work and avoid my first client mistakes."
 date: "2026-11-11"
+updated: "2026-12-11"
 tags: ["freelancing", "students", "gari tech", "entrepreneurship"]
 ---
 
 **The short answer:** to start freelancing as a student in India, pick one skill you can already do, offer one small piece of work to a community of people who might need it, get one real client, finish the job properly, then ask for the next one. I did exactly this in my first year of college in Chennai, and my first paying client came from a WhatsApp group, not from a platform.
 
 I am Boobesh, aka Boo. I started [Gari Tech](/gari-tech) in February 2024, was nominated for [Best Student Freelancer at the Global Freelancers Festival 2026](/blog/nominated-best-student-freelancer-global-freelancers-festival-2026), and have made plenty of mistakes along the way. This is the honest version.
+
+## How to do freelancing as a student in India, step by step
+
+1. **Pick one skill** you can already do and would still enjoy when tired.
+2. **Offer one small piece of work** in a community where people might need it, such as a WhatsApp group or a college club.
+3. **Get one real client** and agree the price, the scope and the number of changes before you start.
+4. **Finish the job properly** and ask for a short review.
+5. **Ask for the next one** or a referral, then raise your price a little.
+
+The rest of this guide explains each step with what I actually did.
 
 ## Is freelancing in college actually realistic?
 
@@ -95,6 +106,9 @@ These come from my own experience, so take them as opinion:
 - A client who is already stressing you out in week one.
 
 ## Questions students ask me
+
+### How to do freelancing as a student in India?
+Pick one skill you can already do, offer one small piece of work to a community that might need it, get one real client, agree the scope and price in writing, finish the job well and ask for the next one. Start small and expect the first payments to be low.
 
 ### Can a college student freelance in India?
 

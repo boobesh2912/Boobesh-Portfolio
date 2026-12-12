@@ -1,6 +1,6 @@
 ---
 title: "Corporate gifting website: Heecart case study"
-excerpt: "A look at Heecart Corporate Gifts, a Chennai corporate gifting store whose website Gari Tech built, and what a gifting site needs: bulk pricing, personalisation and a quick quote."
+excerpt: "A Chennai corporate gifting store whose website Gari Tech built, and what a gifting site needs: bulk pricing, personalisation and a quick quote."
 seoTitle: "Corporate Gifting Website: Heecart Example"
 seoDescription: "What a corporate gifting website needs, using Heecart Corporate Gifts as the example: bulk pricing, logo personalisation, a quick WhatsApp quote and easy UPI payment."
 date: "2026-12-12"

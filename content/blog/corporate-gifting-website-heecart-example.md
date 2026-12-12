@@ -1,19 +1,20 @@
 ---
 title: "Corporate gifting website: Heecart case study"
-excerpt: "A look at Heecart Corporate Gifts, a corporate gifting store Gari Tech has worked on, and what a gifting website needs: bulk pricing, personalisation and a fast quote."
+excerpt: "A look at Heecart Corporate Gifts, a Chennai corporate gifting store whose website Gari Tech built, and what a gifting site needs: bulk pricing, personalisation and a quick quote."
 seoTitle: "Corporate Gifting Website: Heecart Example"
 seoDescription: "What a corporate gifting website needs, using Heecart Corporate Gifts as the example: bulk pricing, logo personalisation, a quick WhatsApp quote and easy UPI payment."
 date: "2026-12-12"
+updated: "2026-12-12"
 tags: ["corporate gifting website", "ecommerce website", "gari tech", "case study", "websites"]
 ---
 
-**The short answer:** a corporate gifting website works when a business can see what it can buy, how it will be personalised, what it costs in bulk and how to get a quote in a minute. [Heecart Corporate Gifts](https://heecartcorporategifts.com/) is a good example of that, and it is a site [Gari Tech](/gari-tech) has worked on. This post looks at what the site does and what any gifting store can learn from it.
+**The short answer:** a corporate gifting website works when a business can see what it can buy, how it will be personalised, what it costs in bulk and how to get a quote in a minute. [Heecart Corporate Gifts](https://heecartcorporategifts.com/) is a good example of that, and it is a website built by [Gari Tech](/gari-tech), my company in Chennai. This post looks at what the site does and what any gifting store can learn from it.
 
 I am Boobesh AG, a content marketer in Chennai and the founder of Gari Tech. I am careful to say only what I can show, so everything below is based on what is visible on the live site.
 
 ## What does Heecart sell?
 
-Heecart is a corporate gifting store. The site shows premium diaries, bottles, pens, eco kits and executive gift kits that can be personalised with a company logo or with each person's name, and delivered in gift boxes. Its homepage promise is "Gifts that make your brand unforgettable", with the line "Thoughtful gifts for a stronger business bond".
+Heecart is a corporate gifting store in Chennai. The site shows premium diaries, bottles, pens, eco kits and executive gift kits that can be personalised with a company logo or with each person's name, and delivered in gift boxes. Its homepage promise is "Gifts that make your brand unforgettable", with the line "Thoughtful gifts for a stronger business bond".
 
 The site says it has delivered 60,000+ orders, has been trusted by businesses since 2018 and takes orders from 1 piece with no big minimums. Those are the store's own claims, shown on its homepage.
 

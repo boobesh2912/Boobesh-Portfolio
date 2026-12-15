@@ -132,24 +132,45 @@ export default function ReviewsSection({
                 </div>
               </article>
             ))}
-            {testimonials.map((t) => (
-              <article
-                key={t.name}
-                className="flex w-[21rem] shrink-0 flex-col rounded-3xl border-2 border-ink bg-butter p-7 text-[#241a05] shadow-[6px_6px_0_var(--ink)] transition-[opacity,translate,scale] duration-300 group-hover/row:opacity-60 hover:!opacity-100 hover:-translate-y-2 hover:scale-[1.02]"
-              >
-                <p className="font-body text-[11px] font-bold uppercase tracking-[0.2em] opacity-70">from a founder</p>
-                <p className="mt-4 flex-1 font-display text-[17px] font-semibold leading-[1.6]">&ldquo;{t.text}&rdquo;</p>
-                <div className="mt-6 border-t border-[#241a05]/25 pt-4">
-                  <p className="font-display text-base font-semibold">{t.name}</p>
-                  <p className="font-body text-[11px] font-semibold uppercase tracking-wider opacity-70">{t.role}</p>
-                  {t.href && (
-                    <Link href={t.href} className="mt-2 inline-block font-body text-[12px] font-bold underline">
-                      read the case study
-                    </Link>
-                  )}
-                </div>
-              </article>
-            ))}
+            {testimonials.map((t) =>
+              t.stars ? (
+                <article
+                  key={t.name}
+                  className="flex w-[21rem] shrink-0 flex-col rounded-3xl border border-line bg-paper p-7 shadow-[0_10px_30px_rgba(23,20,15,0.06)] transition-[opacity,translate,scale] duration-300 group-hover/row:opacity-60 hover:!opacity-100 hover:-translate-y-2 hover:scale-[1.02]"
+                >
+                  <p className="text-lg tracking-widest text-butter" aria-label="5 out of 5 stars">
+                    ★★★★★
+                  </p>
+                  <p className="mt-4 flex-1 font-body text-[15px] leading-[1.75] text-ink">&ldquo;{t.text}&rdquo;</p>
+                  <div className="mt-6 border-t border-line pt-4">
+                    <p className="font-display text-base font-semibold text-ink">{t.name}</p>
+                    <p className="font-body text-[11px] font-semibold uppercase tracking-wider text-ink-soft">{t.role}</p>
+                    {t.href && (
+                      <a href={t.href} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block font-body text-[12px] font-bold text-coral-deep underline">
+                        visit the website
+                      </a>
+                    )}
+                  </div>
+                </article>
+              ) : (
+                <article
+                  key={t.name}
+                  className="flex w-[21rem] shrink-0 flex-col rounded-3xl border-2 border-ink bg-butter p-7 text-[#241a05] shadow-[6px_6px_0_var(--ink)] transition-[opacity,translate,scale] duration-300 group-hover/row:opacity-60 hover:!opacity-100 hover:-translate-y-2 hover:scale-[1.02]"
+                >
+                  <p className="font-body text-[11px] font-bold uppercase tracking-[0.2em] opacity-70">from a founder</p>
+                  <p className="mt-4 flex-1 font-display text-[17px] font-semibold leading-[1.6]">&ldquo;{t.text}&rdquo;</p>
+                  <div className="mt-6 border-t border-[#241a05]/25 pt-4">
+                    <p className="font-display text-base font-semibold">{t.name}</p>
+                    <p className="font-body text-[11px] font-semibold uppercase tracking-wider opacity-70">{t.role}</p>
+                    {t.href && (
+                      <Link href={t.href} className="mt-2 inline-block font-body text-[12px] font-bold underline">
+                        read the case study
+                      </Link>
+                    )}
+                  </div>
+                </article>
+              )
+            )}
           </motion.div>
 
           {!reduced && (

@@ -32,6 +32,8 @@ videoLabel: "Video review from Tejasvi R.A., Founder of Speak With Ikigai"
 
 **What we built:** the website for a counselling centre at [essentialcounselling.in](https://essentialcounselling.in/), built in 2025 on WordPress with online booking.
 
+**In the client's words:** "I had a fantastic experience working with my website builder. From the beginning, he was incredibly patient and took the time to listen to all my ideas and questions. He made sure he fully understood what I wanted and translated that vision into a beautifully designed, functional website. His attention to detail and willingness to make adjustments until everything was just right truly stood out. I highly recommend his services to anyone looking for a professional and thoughtful website builder." That is from Pooja Sri S, Psychologist, about the Essential Counselling Center website.
+
 ## XY Digital Axis: an agency website
 
 **What we built:** the website for a digital agency called XY Digital Axis.

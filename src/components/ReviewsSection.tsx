@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { motion, useScroll, useSpring, useTransform } from "framer-motion";
+import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import { reviews } from "@/content/reviews";
 import VideoReview from "@/components/VideoReview";
@@ -88,6 +89,19 @@ export default function ReviewsSection({
             </p>
           </div>
         </div>
+
+        <figure className="mt-6 rounded-3xl border border-line bg-paper p-6 sm:p-8">
+          <blockquote className="font-display text-xl font-semibold leading-snug text-ink sm:text-2xl">
+            &ldquo;Boobesh managed our content across LinkedIn and X, and the content he created for our LinkedIn page
+            drove real engagement. He&rsquo;s genuinely good with ideas.&rdquo;
+          </blockquote>
+          <figcaption className="mt-4 font-body text-sm text-ink-soft">
+            <span className="font-semibold text-ink">Radhakrishnan Selvaraj (RK)</span>, Founder, Proof.{" "}
+            <Link href="/work/proof-social" className="font-semibold text-coral-deep underline">
+              Read the case study
+            </Link>
+          </figcaption>
+        </figure>
       </div>
 
       {/*

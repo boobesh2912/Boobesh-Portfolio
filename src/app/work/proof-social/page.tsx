@@ -100,6 +100,17 @@ export default function CaseStudyPage() {
               <dd className="text-ink">LinkedIn, X, Content strategy, Startups</dd>
             </dl>
 
+            <figure className="mt-8 rounded-3xl border-2 border-ink bg-butter p-6 text-[#241a05] shadow-[6px_6px_0_var(--ink)] sm:p-8">
+              <p aria-hidden className="font-display text-5xl leading-none">&ldquo;</p>
+              <blockquote className="-mt-2 font-display text-xl font-semibold leading-snug sm:text-2xl">
+                Boobesh managed our content across LinkedIn and X, and the content he created for our LinkedIn page
+                drove real engagement. He&rsquo;s genuinely good with ideas.
+              </blockquote>
+              <figcaption className="mt-4 font-body text-sm font-bold">
+                Radhakrishnan Selvaraj (RK), Founder, Proof
+              </figcaption>
+            </figure>
+
             <h2 className="mt-14 font-display text-2xl font-semibold text-ink">At a glance</h2>
             <ul className="mt-5 grid gap-3 sm:grid-cols-2">
               {glance.map(([n, l]) => (

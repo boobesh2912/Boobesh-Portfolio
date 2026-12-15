@@ -19,6 +19,8 @@ const ventures = [
     logo: false,
     href: "/work/proof-social",
     linkLabel: "read the case study",
+    quote: "He\u2019s genuinely good with ideas.",
+    quoteBy: "Radhakrishnan Selvaraj (RK), Founder, Proof",
   },
   {
     name: "StoryIt",
@@ -84,6 +86,13 @@ export default function VenturesSection() {
                 <p className="mt-3 flex-1 font-body text-[15px] leading-[1.7] text-ink-soft">
                   {v.body}
                 </p>
+
+                {"quote" in v && v.quote && (
+                  <p className="mt-3 border-l-2 border-coral pl-3 font-body text-[14px] leading-[1.6] text-ink">
+                    &ldquo;{v.quote}&rdquo;
+                    <span className="mt-0.5 block text-[12px] font-semibold text-ink-soft">{"quoteBy" in v ? v.quoteBy : ""}</span>
+                  </p>
+                )}
 
                 {v.shot && (
                   <ImageSlot

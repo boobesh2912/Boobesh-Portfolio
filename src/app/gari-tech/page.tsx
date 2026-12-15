@@ -187,7 +187,7 @@ export default function GariTechPage() {
         </div>
         <ReviewsSection
           eyebrow="what clients said"
-          heading="Six Google reviews. All five stars."
+          heading="Six five-star Google reviews, and a founder's word."
         />
         <FaqList items={agencyFaq} heading="Questions about Gari Tech" />
       </main>

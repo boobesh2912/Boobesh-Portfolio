@@ -5,6 +5,7 @@ import { motion, useScroll, useSpring, useTransform } from "framer-motion";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import { reviews } from "@/content/reviews";
+import { testimonials } from "@/content/testimonials";
 import VideoReview from "@/components/VideoReview";
 import { tejasviVideo } from "@/content/videos";
 import { usePrefersReducedMotion } from "@/lib/usePrefersReducedMotion";
@@ -20,7 +21,7 @@ const EDGE = "max(1rem, calc((100vw - 72rem) / 2 + 2rem))";
 
 export default function ReviewsSection({
   eyebrow = "S1 · E3½ · what people said",
-  heading = "Six reviews. All five stars. I did not write any of them.",
+  heading = "Six five-star Google reviews, and a founder's word. I did not write any of them.",
 }: {
   eyebrow?: string;
   heading?: string;
@@ -89,19 +90,6 @@ export default function ReviewsSection({
             </p>
           </div>
         </div>
-
-        <figure className="mt-6 rounded-3xl border border-line bg-paper p-6 sm:p-8">
-          <blockquote className="font-display text-xl font-semibold leading-snug text-ink sm:text-2xl">
-            &ldquo;Boobesh managed our content across LinkedIn and X, and the content he created for our LinkedIn page
-            drove real engagement. He&rsquo;s genuinely good with ideas.&rdquo;
-          </blockquote>
-          <figcaption className="mt-4 font-body text-sm text-ink-soft">
-            <span className="font-semibold text-ink">Radhakrishnan Selvaraj (RK)</span>, Founder, Proof.{" "}
-            <Link href="/work/proof-social" className="font-semibold text-coral-deep underline">
-              Read the case study
-            </Link>
-          </figcaption>
-        </figure>
       </div>
 
       {/*
@@ -141,6 +129,24 @@ export default function ReviewsSection({
                   <p className="font-body text-[11px] font-semibold uppercase tracking-wider text-ink-soft">
                     {r.about} · Google
                   </p>
+                </div>
+              </article>
+            ))}
+            {testimonials.map((t) => (
+              <article
+                key={t.name}
+                className="flex w-[21rem] shrink-0 flex-col rounded-3xl border-2 border-ink bg-butter p-7 text-[#241a05] shadow-[6px_6px_0_var(--ink)] transition-[opacity,translate,scale] duration-300 group-hover/row:opacity-60 hover:!opacity-100 hover:-translate-y-2 hover:scale-[1.02]"
+              >
+                <p className="font-body text-[11px] font-bold uppercase tracking-[0.2em] opacity-70">from a founder</p>
+                <p className="mt-4 flex-1 font-display text-[17px] font-semibold leading-[1.6]">&ldquo;{t.text}&rdquo;</p>
+                <div className="mt-6 border-t border-[#241a05]/25 pt-4">
+                  <p className="font-display text-base font-semibold">{t.name}</p>
+                  <p className="font-body text-[11px] font-semibold uppercase tracking-wider opacity-70">{t.role}</p>
+                  {t.href && (
+                    <Link href={t.href} className="mt-2 inline-block font-body text-[12px] font-bold underline">
+                      read the case study
+                    </Link>
+                  )}
                 </div>
               </article>
             ))}

@@ -108,18 +108,19 @@ export default function SitesSection() {
               </Reveal>
             ))}
 
-            <Reveal className="sm:col-span-2 lg:col-span-3">
-              <div className="flex flex-col items-start gap-5 rounded-2xl border-2 border-dashed border-coral/60 bg-coral/5 p-8 sm:flex-row sm:items-center sm:justify-between">
+            <Reveal delay={0.06}>
+              <div className="flex h-full min-h-[22rem] flex-col justify-between rounded-2xl border-2 border-dashed border-coral/70 bg-coral/5 p-7 transition-colors hover:bg-coral/10">
                 <div>
-                  <p className="font-display text-3xl font-semibold text-ink">
-                    <span className="text-coral-deep">+ more</span> on the way
+                  <p className="font-hand text-3xl text-coral-deep">next could be yours</p>
+                  <p className="mt-2 font-display text-2xl font-semibold leading-tight text-ink">
+                    Want your website here too?
                   </p>
-                  <p className="mt-2 font-display text-xl font-semibold text-ink">Want your website here too?</p>
-                  <p className="mt-1 max-w-xl font-body text-[15px] leading-[1.7] text-ink-soft">
-                    Come to me, tell me what you need, and I will build it. <strong className="font-display text-xl font-bold text-ink">Delivered within 99 hours.</strong>
+                  <p className="mt-3 font-body text-[15px] leading-[1.7] text-ink-soft">
+                    Come to me, tell me what you need, and I will build it.{" "}
+                    <strong className="font-display text-xl font-bold text-ink">Delivered within 99 hours.</strong>
                   </p>
                 </div>
-                <ContactButton className="shrink-0 rounded-full bg-ink px-7 py-3.5 font-body text-sm font-semibold text-cream transition-transform hover:-translate-y-0.5">
+                <ContactButton className="mt-6 w-full rounded-full bg-ink px-7 py-3.5 text-center font-body text-sm font-semibold text-cream transition-transform hover:-translate-y-0.5">
                   get your website
                 </ContactButton>
               </div>

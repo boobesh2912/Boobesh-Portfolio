@@ -7,6 +7,7 @@ import WhatIDoSection from "@/components/WhatIDoSection";
 import FeaturedWorkSection from "@/components/FeaturedWorkSection";
 import SitesSection from "@/components/SitesSection";
 import ReviewsSection from "@/components/ReviewsSection";
+import StudentVoices from "@/components/StudentVoices";
 import VenturesSection from "@/components/VenturesSection";
 import ExperienceSection from "@/components/ExperienceSection";
 import EducationSection from "@/components/EducationSection";
@@ -41,6 +42,7 @@ export default function Home() {
         <SitesSection />
         <TapeDivider items={["six reviews", "five stars", "i did not write any of them"]} tone="butter" tilt={1.4} reverse />
         <ReviewsSection />
+        <StudentVoices />
         <VenturesSection />
         <ExperienceSection />
         <EducationSection />

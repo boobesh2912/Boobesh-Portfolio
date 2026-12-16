@@ -87,7 +87,7 @@ export default function HeroSection() {
               transition={{ duration: 0.6 }}
               className="mb-7 flex w-fit items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 backdrop-blur"
             >
-              <span className="h-1.5 w-1.5 rounded-full bg-[#8fe3c4]" />
+              <span className="h-1.5 w-1.5 rounded-full bg-[#7bc4c4]" />
               <p className="font-body text-[11px] font-semibold uppercase tracking-[0.22em] text-white/80">
                 Boobesh AG · entrepreneur · content marketer · Chennai
               </p>
@@ -103,7 +103,7 @@ export default function HeroSection() {
               <br />
               Master of none.
               <br />
-              <span className="italic text-[#ffd9a8]">Building anyway.</span>
+              <span className="italic text-[#a6e0de]">Building anyway.</span>
             </motion.h1>
 
             <motion.div

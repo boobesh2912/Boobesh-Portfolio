@@ -78,7 +78,7 @@ export default function AskAI() {
         x: (r.left + r.width / 2) / window.innerWidth,
         y: (r.top + r.height / 2) / window.innerHeight,
       },
-      colors: ["#ffd9a8", "#c0563a", "#d9a441", "#8fe3c4"],
+      colors: ["#ffd9a8", "#c0563a", "#d9a441", "#7bc4c4"],
     });
   };
 

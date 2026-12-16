@@ -11,8 +11,10 @@
   --ink-soft: #6d6455;
   --coral: #c0563a;
   --coral-deep: #9c422b;
-  --sage: #5e6b47;
-  --sage-deep: #47543a;
+  /* Pantone 2027 Color of the Year, Aqua Splash (14-4812). The hex is an approximation, check it against Pantone. */
+  --aqua: #7bc4c4;
+  --sage: #4f9d9c;
+  --sage-deep: #2a6b6c;
   --butter: #d9a441;
   --lavender: #7c5a6b;
   --pink: #c98b7a;
@@ -43,8 +45,9 @@
   --ink-soft: #a99e8c;
   --coral: #e07a55;
   --coral-deep: #f0977a;
-  --sage: #93ab7a;
-  --sage-deep: #a9bd93;
+  --aqua: #7bc4c4;
+  --sage: #7bc4c4;
+  --sage-deep: #9ad5d3;
   --butter: #e8bb5c;
   --lavender: #b494a8;
   --pink: #d99f8c;
@@ -70,6 +73,7 @@
   --color-ink-soft: var(--ink-soft);
   --color-coral: var(--coral);
   --color-coral-deep: var(--coral-deep);
+  --color-aqua: var(--aqua);
   --color-sage: var(--sage);
   --color-sage-deep: var(--sage-deep);
   --color-butter: var(--butter);
@@ -270,8 +274,8 @@ textarea,
 .wash-sage {
   background-image: radial-gradient(
     70% 65% at 50% 100%,
-    color-mix(in srgb, var(--sage) 16%, transparent),
-    transparent 72%
+    color-mix(in srgb, var(--aqua) 34%, transparent),
+    transparent 74%
   );
 }
 .wash-plum {
@@ -457,7 +461,7 @@ textarea,
   background-image:
     radial-gradient(40% 55% at 20% 30%, color-mix(in srgb, var(--butter) 28%, transparent), transparent 70%),
     radial-gradient(38% 50% at 80% 25%, color-mix(in srgb, var(--coral) 22%, transparent), transparent 70%),
-    radial-gradient(45% 55% at 55% 90%, color-mix(in srgb, var(--lavender) 24%, transparent), transparent 70%);
+    radial-gradient(45% 55% at 55% 90%, color-mix(in srgb, var(--aqua) 30%, transparent), transparent 70%);
 }
 
 /* halftone dots and blueprint grid, for sections that want a texture */
@@ -483,8 +487,8 @@ textarea,
   --coral: #ff8d66;
   --coral-deep: #ffa688;
   --butter: #f2c25a;
-  --sage: #a3bd86;
-  --sage-deep: #b8cfa0;
+  --sage: #7bc4c4;
+  --sage-deep: #9ad5d3;
   --lavender: #c9a3b8;
   --paper: #1a1610;
   --line: #3a3226;

@@ -67,10 +67,10 @@ export default function LoadingScreen() {
     <AnimatePresence>
       {visible && (
         <motion.div
-          className="fixed inset-0 z-[100] flex flex-col items-center justify-center overflow-hidden bg-coral px-6"
+          className="fixed inset-0 z-[100] flex flex-col items-center justify-center overflow-hidden px-6"
           exit={{ clipPath: "circle(0% at 50% 50%)" }}
           transition={{ duration: 0.5, ease: [0.76, 0, 0.24, 1] }}
-          style={{ clipPath: "circle(150% at 50% 50%)" }}
+          style={{ clipPath: "circle(150% at 50% 50%)", background: "linear-gradient(135deg, #0a4f54 0%, #12868a 55%, #2fc4bd 100%)" }}
         >
           <div className="grain absolute inset-0 opacity-30" />
 
@@ -80,19 +80,19 @@ export default function LoadingScreen() {
             initial={{ scale: 0.2, opacity: 0.5 }}
             animate={{ scale: 2.4, opacity: 0 }}
             transition={{ duration: 2.3, ease: "easeOut" }}
-            className="pointer-events-none absolute h-[38vmin] w-[38vmin] rounded-full border border-cream/40"
+            className="pointer-events-none absolute h-[38vmin] w-[38vmin] rounded-full border border-[#f5f1e8]/40"
           />
 
           <motion.p
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4 }}
-            className="relative mb-1 font-hand text-3xl text-cream/90 sm:text-4xl"
+            className="relative mb-1 font-hand text-3xl text-[#f5f1e8]/90 sm:text-4xl"
           >
             hi, I&apos;m
           </motion.p>
 
-          <div className="relative flex max-w-full items-baseline justify-center overflow-hidden font-display text-[13vw] font-semibold leading-none tracking-tight text-cream sm:text-[8vw]">
+          <div className="relative flex max-w-full items-baseline justify-center overflow-hidden font-display text-[13vw] font-semibold leading-none tracking-tight text-[#f5f1e8] sm:text-[8vw]">
             <span>B</span>
             <span
               className="inline-block overflow-hidden whitespace-nowrap transition-[max-width] duration-100 ease-out"
@@ -115,7 +115,7 @@ export default function LoadingScreen() {
                 animate={{ y: 0, opacity: 1 }}
                 exit={{ y: -18, opacity: 0 }}
                 transition={{ duration: 0.16, ease: "easeOut" }}
-                className="block whitespace-nowrap font-body text-xs font-semibold uppercase tracking-[0.35em] text-cream/85 sm:text-sm"
+                className="block whitespace-nowrap font-body text-xs font-semibold uppercase tracking-[0.35em] text-[#f5f1e8]/85 sm:text-sm"
               >
                 {ROLES[role % ROLES.length]}
               </motion.span>

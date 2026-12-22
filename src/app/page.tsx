@@ -8,6 +8,7 @@ import FeaturedWorkSection from "@/components/FeaturedWorkSection";
 import SitesSection from "@/components/SitesSection";
 import ReviewsSection from "@/components/ReviewsSection";
 import StudentVoices from "@/components/StudentVoices";
+import LinkedInPosts from "@/components/LinkedInPosts";
 import VenturesSection from "@/components/VenturesSection";
 import ExperienceSection from "@/components/ExperienceSection";
 import EducationSection from "@/components/EducationSection";
@@ -52,6 +53,7 @@ export default function Home() {
         <TapeDivider items={["a shiny thing on a shelf", "young entrepreneur of the year", "i forgot to smile"]} tone="sage" tilt={1.6} reverse />
         <AwardSection />
         <BlogTeaserSection />
+        <LinkedInPosts />
         <StampSocials />
         <FaqList items={homeFaq} heading="Questions people ask about Boobesh AG" />
       </main>

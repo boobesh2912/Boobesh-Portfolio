@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Fraunces, Caveat, Manrope } from "next/font/google";
+import { Bricolage_Grotesque, Caveat, Manrope } from "next/font/google";
 import "./globals.css";
 import ContactDialog from "@/components/ContactDialog";
 import PersonalDoor from "@/components/PersonalDoor";
@@ -7,11 +7,11 @@ import Script from "next/script";
 import { SOCIALS } from "@/content/entity";
 import ThemeProvider, { themeInitScript } from "@/components/ThemeProvider";
 
-const fraunces = Fraunces({
+const display = Bricolage_Grotesque({
   variable: "--font-display",
   subsets: ["latin"],
   weight: "variable",
-  axes: ["SOFT", "WONK", "opsz"],
+  axes: ["opsz"],
 });
 
 const caveat = Caveat({
@@ -218,7 +218,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${fraunces.variable} ${caveat.variable} ${manrope.variable} h-full antialiased`}
+      className={`${display.variable} ${caveat.variable} ${manrope.variable} h-full antialiased`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />

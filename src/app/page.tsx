@@ -7,6 +7,7 @@ import WhatIDoSection from "@/components/WhatIDoSection";
 import FeaturedWorkSection from "@/components/FeaturedWorkSection";
 import SitesSection from "@/components/SitesSection";
 import ReviewsSection from "@/components/ReviewsSection";
+import HandNote from "@/components/HandNote";
 import StudentVoices from "@/components/StudentVoices";
 import LinkedInPosts from "@/components/LinkedInPosts";
 import VenturesSection from "@/components/VenturesSection";
@@ -32,6 +33,7 @@ export default function Home() {
       <main className="flex-1">
         <HeroSection />
         <div className="bg-aurora">
+          <HandNote />
           <QuickFacts />
           <AboutSection />
         </div>

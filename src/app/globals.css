@@ -142,6 +142,12 @@ body {
 
 .font-display {
   font-family: var(--font-display);
+  letter-spacing: -0.015em;
+}
+/* the display face has no true italic, so never fake one */
+.font-display.italic,
+.font-display .italic {
+  font-style: normal;
 }
 .font-hand {
   font-family: var(--font-hand);
